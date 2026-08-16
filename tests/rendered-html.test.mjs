@@ -38,6 +38,10 @@ test("server-renders the bilingual Hugo AI Store Manager website", async () => {
   assert.match(html, /收藏只是信号/);
   assert.match(html, /\/product\/office-3d\.png/);
   assert.match(html, /Amazon US/i);
+  assert.match(html, /卖家店铺后台/);
+  assert.match(html, /买家前台/);
+  assert.match(html, /同一店铺上下文/);
+  assert.match(html, /browser-workspace\.png/);
   assert.match(html, /href="\/en"/);
   assert.match(html, /href="\/login"/);
   assert.doesNotMatch(html, /codex-preview|Building your site|react-loading-skeleton/);
@@ -52,6 +56,9 @@ test("server-renders the English marketing route", async () => {
   assert.match(html, /Not a wrapper/);
   assert.match(html, /See who owns the problem/);
   assert.match(html, /A save is only a signal/);
+  assert.match(html, /Seller backend/);
+  assert.match(html, /Buyer storefront/);
+  assert.match(html, /One store context/);
   assert.match(html, /href="\/en\/login"/);
 });
 

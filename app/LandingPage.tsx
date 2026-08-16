@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- vinext dev does not support next/image and these are local product captures. */
 import { MobileMenu } from "./MobileMenu";
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 
 type Locale = "zh" | "en";
 
@@ -28,6 +28,17 @@ const content = {
     heroAgent: "AI 店长正在拆解任务",
     heroSteps: ["读取广告与利润事实", "生成可审阅调价方案", "等待你批准后执行"],
     context: "LIVE STORE CONTEXT",
+    browserStory: {
+      eyebrow: "CO-BROWSE · 双端已登录",
+      title: "卖家后台 + 买家前台",
+      seller: "卖家店铺后台",
+      sellerMeta: "Seller Central · 已登录",
+      buyer: "买家前台",
+      buyerMeta: "Amazon.com · 已登录",
+      sync: "同一店铺上下文",
+      contextValue: "SELLER CENTRAL ↔ AMAZON.COM",
+      flow: ["读取后台事实", "核验前台页面", "审批后执行"],
+    },
     platformEyebrow: "ONE COMMAND CENTER",
     platformTitle: "告别工具跳转。一个平台，接管全部经营上下文。",
     platformCopy:
@@ -155,6 +166,17 @@ const content = {
     heroAgent: "AI COO is decomposing the goal",
     heroSteps: ["Read ads and profit facts", "Draft a reviewable bid plan", "Execute after your approval"],
     context: "LIVE STORE CONTEXT",
+    browserStory: {
+      eyebrow: "CO-BROWSE · TWO SESSIONS LIVE",
+      title: "Seller backend + storefront",
+      seller: "Seller backend",
+      sellerMeta: "Seller Central · signed in",
+      buyer: "Buyer storefront",
+      buyerMeta: "Amazon.com · signed in",
+      sync: "One store context",
+      contextValue: "SELLER CENTRAL ↔ AMAZON.COM",
+      flow: ["Read backend facts", "Verify storefront", "Execute after approval"],
+    },
     platformEyebrow: "ONE COMMAND CENTER",
     platformTitle: "Stop switching tools. Run every operation from one place.",
     platformCopy:
@@ -276,7 +298,7 @@ function Brand({ compact = false }: { compact?: boolean }) {
   );
 }
 
-function ProductFrame({ src, alt, className = "", eager = false }: { src: string; alt: string; className?: string; eager?: boolean }) {
+function ProductFrame({ src, alt, className = "", eager = false, children }: { src: string; alt: string; className?: string; eager?: boolean; children?: ReactNode }) {
   return (
     <div className={`product-frame ${className}`}>
       <div className="frame-bar">
@@ -288,6 +310,7 @@ function ProductFrame({ src, alt, className = "", eager = false }: { src: string
       </div>
       <div className="frame-media">
         <img src={src} alt={alt} width="1440" height="900" loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : "auto"} decoding="async" />
+        {children}
       </div>
     </div>
   );
@@ -346,8 +369,34 @@ export function LandingPage({ locale }: { locale: Locale }) {
         <div className="hero-stage" aria-label={isZh ? "雨果AI 店长产品预览" : "Hugo AI product preview"}>
           <div className="hero-orbit orbit-one" aria-hidden="true" />
           <div className="hero-orbit orbit-two" aria-hidden="true" />
-          <div className="context-chip"><span className="live-dot" />{t.context}<strong>AMAZON US</strong></div>
-          <ProductFrame src="/product/workspace.png" alt={isZh ? "雨果AI 店长统一经营工作台" : "Hugo AI unified seller workspace"} className="hero-product" eager />
+          <div className="context-chip"><span className="live-dot" />{t.context}<strong>{t.browserStory.contextValue}</strong></div>
+          <ProductFrame src="/product/browser-workspace.png" alt={isZh ? "雨果AI 店长同时打开卖家后台与买家前台" : "Hugo AI with seller backend and buyer storefront open together"} className="hero-product" eager>
+            <div className="commerce-cobrowse" aria-label={t.browserStory.title}>
+              <div className="cobrowse-head">
+                <div><span>{t.browserStory.eyebrow}</span><strong>{t.browserStory.title}</strong></div>
+                <i><span className="live-dot" />2 LIVE</i>
+              </div>
+              <div className="surface-card is-seller-surface">
+                <div className="surface-card-bar"><span className="amazon-mark">a</span><div><strong>{t.browserStory.seller}</strong><small>{t.browserStory.sellerMeta}</small></div><i className="surface-lock">✓</i></div>
+                <div className="seller-console">
+                  <div className="seller-console-title"><span>Advertising</span><b>Campaign manager</b></div>
+                  <div className="seller-metrics"><span><small>ACOS</small><strong>27.4%</strong></span><span><small>Sales</small><strong>$8.2K</strong></span><span><small>Orders</small><strong>184</strong></span></div>
+                  <div className="seller-chart"><i /><i /><i /><i /><i /><i /><i /></div>
+                </div>
+              </div>
+              <div className="surface-sync"><span>↕</span><strong>{t.browserStory.sync}</strong><i className="live-dot" /></div>
+              <div className="surface-card is-storefront-surface">
+                <div className="surface-card-bar"><span className="amazon-mark is-dark">a</span><div><strong>{t.browserStory.buyer}</strong><small>{t.browserStory.buyerMeta}</small></div><i className="surface-lock">✓</i></div>
+                <div className="storefront-page">
+                  <div className="storefront-product"><span>H</span><i /><i /></div>
+                  <div className="storefront-copy"><small>HUGO HOME</small><strong>Ergonomic workspace essential</strong><span>★★★★★ <b>4.8</b></span><em>$39.90</em><span className="storefront-cta">Add to Cart</span></div>
+                </div>
+              </div>
+              <div className="cobrowse-flow">
+                {t.browserStory.flow.map((item, index) => <span key={item} className={index === 1 ? "is-active" : ""}><i>{index + 1}</i>{item}</span>)}
+              </div>
+            </div>
+          </ProductFrame>
           <div className="agent-float-card">
             <div className="agent-card-head"><span className="mini-brand">H</span><div><strong>{t.heroAgent}</strong><small>Agent run · 03:42</small></div><i className="agent-pulse" /></div>
             <p>“{t.heroPrompt}”</p>
