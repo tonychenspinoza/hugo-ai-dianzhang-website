@@ -1,13 +1,13 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-async function render() {
+async function render(pathname = "/") {
   const workerUrl = new URL("../dist/server/index.js", import.meta.url);
   workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}`);
   const { default: worker } = await import(workerUrl.href);
 
   return worker.fetch(
-    new Request("http://localhost/", {
+    new Request(`http://localhost${pathname}`, {
       headers: { accept: "text/html" },
     }),
     {
@@ -22,16 +22,45 @@ async function render() {
   );
 }
 
-test("server-renders the Hugo AI Store Manager website", async () => {
+test("server-renders the bilingual Hugo AI Store Manager website", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
   assert.match(html, /<title>雨果AI 店长/);
-  assert.match(html, /把经营目标/);
-  assert.match(html, /回读验证结果/);
+  assert.match(html, /卖家版 Codex/);
+  assert.match(html, /学习雷达/);
+  assert.match(html, /知识大脑/);
+  assert.match(html, /插件与 MCP/);
   assert.match(html, /Seller Harness/);
-  assert.match(html, /Amazon US/);
+  assert.match(html, /Amazon US/i);
+  assert.match(html, /href="\/en"/);
+  assert.match(html, /href="\/login"/);
   assert.doesNotMatch(html, /codex-preview|Building your site|react-loading-skeleton/);
+});
+
+test("server-renders the English marketing route", async () => {
+  const response = await render("/en");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /Codex for sellers/);
+  assert.match(html, /Learning radar/i);
+  assert.match(html, /Not a wrapper/);
+  assert.match(html, /href="\/en\/login"/);
+});
+
+test("server-renders the bilingual account entry routes", async () => {
+  const [zhResponse, enResponse] = await Promise.all([render("/login"), render("/en/login")]);
+  assert.equal(zhResponse.status, 200);
+  assert.equal(enResponse.status, 200);
+  const [zh, en] = await Promise.all([zhResponse.text(), enResponse.text()]);
+  for (const html of [zh, en]) {
+    assert.match(html, /ChatGPT/);
+    assert.match(html, /Google/);
+    assert.match(html, /GitHub/);
+    assert.match(html, /signin-with-chatgpt/);
+  }
+  assert.match(zh, /手机号/);
+  assert.match(en, /Phone/);
 });

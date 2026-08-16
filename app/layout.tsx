@@ -14,22 +14,28 @@ export async function generateMetadata(): Promise<Metadata> {
   const socialImage = `${protocol}://${host}/og.png`;
 
   return {
-    title: "雨果AI 店长｜把经营目标变成被验证的结果",
+    title: "雨果AI 店长｜卖家版 Codex，让运营自动运行",
     description:
-      "面向 Amazon 美国站卖家的本地优先 AI 经营工作台。理解店铺上下文，生成可审阅方案，授权后执行，并回读验证结果。",
-    keywords: ["雨果AI", "AI 店长", "Amazon 运营", "跨境电商 AI", "AI COO"],
+      "面向 Amazon 卖家的 AI 操作系统：统一店铺、广告、ERP、物流、知识与任务，提供 Seller Skills、MCP 生态与生产级 Seller Harness。",
+    keywords: ["雨果AI", "AI 店长", "卖家版 Codex", "Amazon 运营自动化", "跨境电商 AI", "AI COO", "Seller Harness"],
+    alternates: {
+      languages: {
+        "zh-CN": "/",
+        "en-US": "/en",
+      },
+    },
     openGraph: {
-      title: "雨果AI 店长｜让 AI 开始经营，而不只是回答",
+      title: "雨果AI 店长｜卖家版 Codex，让运营自动运行",
       description:
-        "从经营目标到可审阅方案、受控执行与回读核验，一个真正能交付的 AI 经营工作台。",
+        "一个平台连接店铺、广告、ERP、知识、任务与卖家生态。AI 规划、执行并回读验证。",
       type: "website",
       locale: "zh_CN",
-      images: [{ url: socialImage, width: 1536, height: 1024, alt: "雨果AI 店长" }],
+      images: [{ url: socialImage, width: 1536, height: 1024, alt: "雨果AI 店长：卖家版 Codex，让运营自动运行" }],
     },
     twitter: {
       card: "summary_large_image",
-      title: "雨果AI 店长｜让 AI 开始经营，而不只是回答",
-      description: "面向 Amazon 美国站卖家的本地优先 AI 经营工作台。",
+      title: "雨果AI 店长｜卖家版 Codex，让运营自动运行",
+      description: "面向 Amazon 卖家的生产级 AI 操作系统。",
       images: [socialImage],
     },
   };
