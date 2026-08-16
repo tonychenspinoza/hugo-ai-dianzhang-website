@@ -43,9 +43,17 @@ const content = {
     platformTitle: "告别工具跳转。一个平台，接管全部经营上下文。",
     platformCopy:
       "Amazon 前台、Seller Central、广告后台、ERP 与服务商数据不再是五个孤岛。付一次平台费用，获得同一套上下文、任务与执行入口。",
-    oldWay: "以前：在工具之间搬运信息",
-    newWay: "现在：围绕经营目标协同",
-    oldTools: ["Seller Central", "Ads Console", "ERP", "物流群", "表格"],
+    oldWay: "以前：每个工具都是一座孤岛",
+    newWay: "现在：全部进入 Codex 经营侧栏",
+    oldTools: ["Amazon 前台", "Seller Central", "广告后台", "领星 ERP", "跨境物流", "表格"],
+    platformApps: [
+      ["买家前台", "Amazon.com · 商品与价格", "buyer"],
+      ["卖家后台", "Seller Central · 订单与库存", "seller"],
+      ["广告后台", "Amazon Ads · ACOS 与竞价", "ads"],
+      ["领星 ERP", "利润、采购与补货", "erp"],
+      ["跨境物流", "头程与入仓节点", "logistics"],
+      ["经营表格", "本机文档与数据", "sheet"],
+    ],
     newFlow: ["目标", "计划", "审批", "执行", "验证"],
     capabilityEyebrow: "8 CORE SYSTEMS",
     capabilityTitle: "一套真正为卖家生产环境设计的 AI 系统",
@@ -57,7 +65,7 @@ const content = {
       "知识大脑",
       "任务看板",
       "学习雷达",
-      "具身交互",
+      "3D 办公室",
       "插件与 MCP",
       "Seller Harness",
     ],
@@ -66,8 +74,9 @@ const content = {
         index: "01",
         kicker: "卖家版 Codex",
         title: "从一句经营目标，落到每天自动运行的闭环",
-        copy: "AI 理解店铺上下文，组合 Skill、数据依赖与检查频率。卖家先审阅方案，再决定哪些环节可以进入观察或执行。",
+        copy: "AI 把一个经营目标拆成可复用 Skill，并按每天的检查频率串联执行、审批和结果回读，形成真正持续运行的经营闭环。",
         bullets: ["目标自动拆解", "依赖与边界可见", "先观察再执行"],
+        loop: [["店铺晨检", "07:00 自动读取"], ["库存预测", "识别断货风险"], ["广告优化", "生成调价提案"], ["Listing 巡检", "检查转化异常"], ["人工审批", "关键写入确认"], ["结果回读", "验证后进入明日"]],
       },
       skills: {
         index: "02",
@@ -82,6 +91,7 @@ const content = {
         title: "会生长的卖家知识大脑",
         copy: "Amazon 政策、ERP 事实、团队经验和执行结果形成可检索、可解释、可追溯的经营知识网络。",
         stats: ["117 神经元", "386 条连接", "自动路由开启"],
+        nodes: ["Amazon 政策", "ERP 事实", "广告实验", "Listing 经验"],
       },
       taskboard: {
         index: "04",
@@ -95,17 +105,18 @@ const content = {
       learning: {
         index: "05",
         kicker: "LEARNING RADAR",
-        title: "收藏只是信号，核验通过才成为经营知识",
-        copy: "公众号、B 站、抖音、视频号与团队分享先去重、提炼，再与店铺事实交叉验证；最后由负责人复核入脑，杜绝“码来主义”。",
+        title: "你点赞收藏的内容，自动进入卖家知识闭环",
+        copy: "任务看板里的学习雷达会接住抖音、视频号、公众号与团队分享，自动去重、提炼、调研并转成经营机会；核验通过后再进入知识库。",
         flow: ["点赞 / 收藏", "AI 提炼", "店铺核验", "进入知识库"],
         sources: ["微信公众号", "B 站", "抖音", "视频号", "团队分享"],
         rule: "未经来源、适用范围与店铺数据验证的内容，不会被 AI 店长引用。",
+        captures: [["抖音", "已收藏", "低预算广告结构拆解"], ["视频号", "已点赞", "主图点击率提升案例"], ["公众号", "团队分享", "FBA 补货节奏方法"]],
       },
       office: {
         index: "06",
         kicker: "EMBODIED AI",
-        title: "3D 办公室与桌宠，重新定义人机协作",
-        copy: "AI 店长与虚拟员工把任务状态映射为可感知的空间：工作、等待审批、异常和完成，一眼可见。",
+        title: "AI 团队的 3D 办公室",
+        copy: "商品、广告与经营团队在同一个沉浸式空间中协作，任务、状态与成果以空间化方式持续呈现。",
         stations: ["广告席", "Listing 席", "库存席"],
         petStatus: "正在为店铺工作",
         modes: ["3D 店铺空间", "桌宠常驻", "任务状态空间化"],
@@ -113,8 +124,8 @@ const content = {
       ecosystem: {
         index: "07",
         kicker: "PLUGIN + MCP",
-        title: "连接卖家生态里，你需要的一切",
-        copy: "Amazon 官方、广告、领星 ERP、西柚洞察、物流、财税与本机生产力工具，在统一能力中心完成连接和治理。",
+        title: "一个插件生态，连接卖家需要的一切",
+        copy: "Amazon 官方、广告、领星 ERP、西柚洞察、物流、财税与本机生产力工具，以插件与 MCP 方式接入 Seller Harness。",
         connectors: ["SP-API", "Amazon Ads", "领星 ERP", "西柚洞察", "物流", "财税", "文档", "浏览器"],
       },
       harness: {
@@ -181,9 +192,17 @@ const content = {
     platformTitle: "Stop switching tools. Run every operation from one place.",
     platformCopy:
       "Your storefront, Seller Central, ads console, ERP and providers no longer live in separate islands. One subscription brings context, tasks and execution into a single operating system.",
-    oldWay: "Before: moving information between tools",
-    newWay: "Now: coordinating around outcomes",
-    oldTools: ["Seller Central", "Ads Console", "ERP", "Logistics chat", "Sheets"],
+    oldWay: "Before: every tool was an island",
+    newWay: "Now: every surface lives in the Codex sidecar",
+    oldTools: ["Amazon Storefront", "Seller Central", "Ads Console", "Lingxing ERP", "Logistics", "Sheets"],
+    platformApps: [
+      ["Buyer storefront", "Amazon.com · listing & price", "buyer"],
+      ["Seller backend", "Seller Central · orders & stock", "seller"],
+      ["Ads console", "Amazon Ads · ACOS & bids", "ads"],
+      ["Lingxing ERP", "Profit, purchase & replenishment", "erp"],
+      ["Logistics", "Freight and inbound milestones", "logistics"],
+      ["Operating sheets", "Local docs and data", "sheet"],
+    ],
     newFlow: ["Goal", "Plan", "Approve", "Execute", "Verify"],
     capabilityEyebrow: "8 CORE SYSTEMS",
     capabilityTitle: "A real AI system for seller production environments",
@@ -195,7 +214,7 @@ const content = {
       "Knowledge brain",
       "Task board",
       "Learning radar",
-      "Embodied AI",
+      "3D office",
       "Plugins & MCP",
       "Seller Harness",
     ],
@@ -204,8 +223,9 @@ const content = {
         index: "01",
         kicker: "CODEX FOR SELLERS",
         title: "Turn one operating goal into a loop that runs every day",
-        copy: "AI understands store context, composes Skills, data dependencies and review cadence. Sellers inspect the plan before choosing what may observe or execute.",
+        copy: "AI decomposes one operating goal into reusable Skills, then schedules reading, approval, execution and read-back as a loop that runs every day.",
         bullets: ["Goal decomposition", "Visible dependencies", "Observe before execute"],
+        loop: [["Store check", "Read at 07:00"], ["Stock forecast", "Detect stockout risk"], ["Ad optimization", "Prepare bid proposal"], ["Listing audit", "Check conversion shifts"], ["Human approval", "Confirm critical writes"], ["Read-back", "Verify for tomorrow"]],
       },
       skills: {
         index: "02",
@@ -220,6 +240,7 @@ const content = {
         title: "A seller knowledge brain that keeps growing",
         copy: "Amazon policy, ERP facts, team experience and execution outcomes become a searchable, explainable and traceable operating graph.",
         stats: ["117 neurons", "386 synapses", "Auto-routing on"],
+        nodes: ["Amazon policy", "ERP facts", "Ad experiments", "Listing lessons"],
       },
       taskboard: {
         index: "04",
@@ -233,17 +254,18 @@ const content = {
       learning: {
         index: "05",
         kicker: "LEARNING RADAR",
-        title: "A save is only a signal. Verification turns it into knowledge.",
-        copy: "WeChat, Bilibili, Douyin, video channels and team shares are deduplicated, distilled and checked against store facts—then reviewed by a responsible owner before entering the brain.",
+        title: "Turn every like and save into a seller learning loop",
+        copy: "Learning Radar inside the task board catches Douyin, Channels, WeChat and team shares, then deduplicates, distills, researches and turns them into operating opportunities before verified knowledge.",
         flow: ["Like / Save", "AI distills", "Store check", "Knowledge"],
         sources: ["WeChat", "Bilibili", "Douyin", "Channels", "Team shares"],
         rule: "Content without verified sources, scope and store evidence is never cited by the AI COO.",
+        captures: [["Douyin", "Saved", "Low-budget ad structure"], ["Channels", "Liked", "Main image CTR case"], ["WeChat", "Team share", "FBA replenishment cadence"]],
       },
       office: {
         index: "06",
         kicker: "EMBODIED AI",
-        title: "A 3D office and desktop companion for a new AI relationship",
-        copy: "Your AI COO and virtual specialists turn working, waiting, warnings and completions into a spatial experience you can understand at a glance.",
+        title: "Your AI team's 3D office",
+        copy: "Product, advertising and operations specialists work together in one immersive space where tasks, states and outcomes stay spatially visible.",
         stations: ["Ads desk", "Listing desk", "Inventory desk"],
         petStatus: "Working on your store",
         modes: ["3D store space", "Always-on companion", "Spatial task states"],
@@ -251,8 +273,8 @@ const content = {
       ecosystem: {
         index: "07",
         kicker: "PLUGIN + MCP",
-        title: "Connect everything in the seller ecosystem",
-        copy: "Amazon, Ads, Lingxing ERP, Xiyou Insights, logistics, tax and local productivity tools—all connected and governed in one capability center.",
+        title: "One plugin ecosystem for every seller tool",
+        copy: "Amazon, Ads, Lingxing ERP, Insights, logistics, tax and local productivity tools connect to Seller Harness through plugins and MCP.",
         connectors: ["SP-API", "Amazon Ads", "Lingxing ERP", "Insights", "Logistics", "Tax", "Docs", "Browser"],
       },
       harness: {
@@ -314,6 +336,15 @@ function ProductFrame({ src, alt, className = "", eager = false, children }: { s
       </div>
     </div>
   );
+}
+
+function MiniToolScreen({ kind }: { kind: string }) {
+  if (kind === "buyer") return <div className="tool-screen is-buyer"><div className="mini-product-art"><span>H</span></div><div><i>★★★★★</i><b>$39.90</b><em>ADD TO CART</em></div></div>;
+  if (kind === "seller") return <div className="tool-screen is-seller"><span><small>Today&apos;s orders</small><b>184</b></span><span><small>Revenue</small><b>$8.2K</b></span><div><i /><i /><i /><i /><i /></div></div>;
+  if (kind === "ads") return <div className="tool-screen is-ads"><span><small>ACOS</small><b>27.4%</b></span><div><i /><i /><i /><i /><i /><i /></div><em>−3.8% this week</em></div>;
+  if (kind === "erp") return <div className="tool-screen is-erp"><header><span>SKU</span><span>Stock</span><span>Margin</span></header>{["H-102", "H-208", "H-306"].map((sku, index) => <div key={sku}><b>{sku}</b><span>{[326, 84, 219][index]}</span><em>{[31, 24, 38][index]}%</em></div>)}</div>;
+  if (kind === "logistics") return <div className="tool-screen is-logistics"><div><i className="is-done" /><span>Factory</span><i className="is-done" /><span>In transit</span><i /><span>FBA</span></div><small>ONT8 · ETA 4 days</small></div>;
+  return <div className="tool-screen is-sheet">{Array.from({ length: 24 }, (_, index) => <i key={index} className={index === 8 || index === 15 ? "is-hot" : ""} />)}</div>;
 }
 
 function FeatureHeading({ data }: { data: { index: string; kicker: string; title: string; copy: string } }) {
@@ -420,22 +451,28 @@ export function LandingPage({ locale }: { locale: Locale }) {
           <h2>{t.platformTitle}</h2>
           <p>{t.platformCopy}</p>
         </div>
-        <div className="switch-visual">
-          <div className="switch-side is-before">
-            <div className="switch-label"><span>01</span>{t.oldWay}</div>
-            <div className="tool-chaos">
-              {t.oldTools.map((tool, index) => <span key={tool} style={{ "--i": index } as CSSProperties}>{tool}<i /></span>)}
-              <div className="chaos-lines" aria-hidden="true" />
+        <div className="seller-sidecar-showcase">
+          <div className="sidecar-window-bar"><span /><span /><span /><p>app.hugo.ai / seller-workspace</p><b><i className="live-dot" />6 LIVE SESSIONS</b></div>
+          <div className="sidecar-workspace">
+            <div className="sidecar-rail"><Brand compact />{["⌂", "◎", "✓", "⌘", "⊞"].map((item, index) => <span key={item} className={index === 1 ? "is-active" : ""}>{item}</span>)}</div>
+            <div className="sidecar-conversation">
+              <div className="switch-label"><span>01</span>{t.oldWay}</div>
+              <div className="conversation-goal"><small>SELLER GOAL</small><strong>{isZh ? "检查新品利润、广告与前台价格，给出今天的经营动作" : "Check launch margin, ads and storefront price, then propose today's actions"}</strong></div>
+              <div className="conversation-response"><span className="mini-brand">H</span><div><small>HUGO AI</small><p>{isZh ? "我会在右侧依次读取 6 个已登录系统，并把事实放进同一个任务上下文。" : "I will read six signed-in systems in the right sidecar and place every fact into one task context."}</p></div></div>
+              <div className="sidecar-result-flow">{t.newFlow.map((item, index) => <span key={item} className={index === 1 ? "is-active" : ""}><i>{index + 1}</i>{item}</span>)}</div>
             </div>
+            <aside className="seller-tool-sidecar">
+              <header><div><span>02 · {t.newWay}</span><strong>{isZh ? "经营浏览器侧栏" : "Operations browser sidecar"}</strong></div><b><i className="live-dot" />SYNCED</b></header>
+              <div className="sidecar-app-tabs">{t.platformApps.map(([name, , kind], index) => <span key={name} className={index === 1 ? "is-active" : ""}><i className={`is-${kind}`}>{name.charAt(0)}</i>{name}</span>)}</div>
+              <div className="sidecar-app-gallery">
+                {t.platformApps.map(([name, meta, kind]) => <article key={name} className={`mini-tool-window is-${kind}`}>
+                  <header><i>{name.charAt(0)}</i><div><strong>{name}</strong><small>{meta}</small></div><b>LIVE</b></header>
+                  <MiniToolScreen kind={kind} />
+                </article>)}
+              </div>
+            </aside>
           </div>
-          <div className="switch-arrow" aria-hidden="true"><span>→</span></div>
-          <div className="switch-side is-after">
-            <div className="switch-label"><span>02</span>{t.newWay}</div>
-            <div className="goal-core"><Brand compact /><span className="core-ring" /><span className="core-ring ring-two" /></div>
-            <div className="new-flow">
-              {t.newFlow.map((item, index) => <span key={item} className={index === 3 ? "is-active" : ""}><i>{index + 1}</i>{item}</span>)}
-            </div>
-          </div>
+          <div className="sidecar-caption"><span className="live-dot" /><strong>{isZh ? "同一个 Codex，上下文不丢失" : "One Codex. No context lost."}</strong><p>{isZh ? "前台、后台、ERP 与服务商都在任务右侧协同打开" : "Storefront, backend, ERP and providers stay open beside the task"}</p></div>
         </div>
       </section>
 
@@ -453,11 +490,13 @@ export function LandingPage({ locale }: { locale: Locale }) {
           <article className="feature-block feature-command" id="feature-1">
             <FeatureHeading data={t.features.command} />
             <div className="feature-visual command-visual">
-              <ProductFrame src="/product/automation-center.png" alt={t.features.command.title} />
-              <div className="context-stack">
-                {t.features.command.bullets.map((item, index) => <span key={item}><i>{["◎", "✦", "✓"][index]}</i>{item}</span>)}
+              <div className="skill-loop-canvas" aria-label={isZh ? "每日经营 Skill 闭环画布" : "Daily operating Skill loop canvas"}>
+                <div className="skill-canvas-bar"><span><i /><i /><i />HUGO SKILL CANVAS</span><b><i className="live-dot" />{isZh ? "每天自动运行" : "RUNS DAILY"}</b></div>
+                <div className="skill-loop-orbit orbit-a" /><div className="skill-loop-orbit orbit-b" />
+                <div className="skill-loop-core"><span className="mini-brand">H</span><strong>{isZh ? "每日经营闭环" : "DAILY OPS LOOP"}</strong><small>{isZh ? "围绕利润与增长目标" : "Margin + growth objective"}</small></div>
+                {t.features.command.loop.map(([name, meta], index) => <div key={name} className={`skill-loop-node node-${index + 1}`}><i>{index + 1}</i><div><strong>{name}</strong><small>{meta}</small></div><b>{index === 4 ? "!" : "✓"}</b></div>)}
+                <div className="skill-loop-return"><span>↻</span><div><strong>{isZh ? "结果回读后更新明日计划" : "Read-back updates tomorrow's plan"}</strong><small>{isZh ? "证据保留 · 异常重试 · 人类最终控制" : "Evidence · retry · human control"}</small></div></div>
               </div>
-              <div className="command-line"><span className="mini-brand">H</span><p>{isZh ? "创建一个新品上架项目，并接入竞品与关键词研究" : "Create a product launch project with competitor and keyword research"}</p><b>↑</b></div>
             </div>
           </article>
 
@@ -474,8 +513,8 @@ export function LandingPage({ locale }: { locale: Locale }) {
               <FeatureHeading data={t.features.knowledge} />
               <div className="feature-visual neural-card">
                 <img src="/product/knowledge-brain-3d.png" alt={t.features.knowledge.title} width="1440" height="920" loading="lazy" decoding="async" />
-                <div className="neural-overlay" />
-                <div className="neural-stats">{t.features.knowledge.stats.map((item) => <span key={item}>{item}</span>)}</div>
+                <div className="neural-space-label"><span className="live-dot" /><strong>HUGO NEURAL CORE</strong><small>{t.features.knowledge.stats[0]} · {t.features.knowledge.stats[1]}</small></div>
+                <div className="neural-node-labels">{t.features.knowledge.nodes.map((item, index) => <span key={item} className={`node-${index + 1}`}><i />{item}</span>)}</div>
               </div>
             </article>
           </div>
@@ -496,17 +535,18 @@ export function LandingPage({ locale }: { locale: Locale }) {
           <article className="feature-block feature-learning" id="feature-5">
             <FeatureHeading data={t.features.learning} />
             <div className="feature-visual learning-visual">
-              <div className="learning-story">
-                <div className="learning-intake">
-                  <div className="radar-orb"><i /><i /><i /><span>RADAR</span></div>
-                  <p>{isZh ? "输入信号" : "INPUT SIGNALS"}</p>
-                  <div className="learning-sources">{t.features.learning.sources.map((item) => <span key={item}>{item}</span>)}</div>
-                  <div className="learning-rule"><b>{isZh ? "收藏 ≠ 知识" : "SAVE ≠ KNOWLEDGE"}</b><span>{t.features.learning.rule}</span></div>
+              <div className="learning-taskboard-ui">
+                <div className="learning-board-nav"><strong>{isZh ? "任务看板" : "Task board"}</strong><span>{isZh ? "今日经营" : "Today"}</span><span>{isZh ? "全部任务" : "All tasks"}</span><span className="is-active">◎ {isZh ? "学习雷达" : "Learning radar"}</span><b><i className="live-dot" />AI {isZh ? "自动整理中" : "ORGANIZING"}</b></div>
+                <div className="learning-board-head"><div><span>{isZh ? "兴趣信号 → 店铺机会 → 经营任务 → 已验证知识" : "INTEREST → OPPORTUNITY → TASK → VERIFIED KNOWLEDGE"}</span><strong>{isZh ? "经营学习雷达" : "Operating Learning Radar"}</strong></div><em>+ {isZh ? "收集内容" : "Capture"}</em></div>
+                <div className="learning-board-metrics">{[[isZh ? "内容收集" : "Captured", "128"], [isZh ? "今日机会" : "Opportunities", "12"], [isZh ? "调研中" : "Researching", "6"], [isZh ? "已转知识" : "Verified", "34"]].map(([label, value], index) => <span key={label} className={index === 1 ? "is-hot" : ""}><small>{label}</small><strong>{value}</strong></span>)}</div>
+                <div className="learning-board-pipeline">
+                  <section className="learning-capture-feed"><header><span>01</span><strong>{isZh ? "点赞与收藏自动进入" : "Likes and saves arrive"}</strong></header>{t.features.learning.captures.map(([platform, action, title], index) => <article key={title}><div className={`learning-video-thumb is-${index + 1}`}><span>▶</span><b>{platform}</b></div><div><small>{action}</small><strong>{title}</strong><em>{isZh ? "已去重 · 待提炼" : "Deduped · queued"}</em></div></article>)}</section>
+                  <div className="learning-pipeline-arrow"><span>→</span><small>AI</small></div>
+                  <section className="learning-opportunity-card"><header><span>02</span><strong>{isZh ? "转译为店铺机会" : "Translate to store opportunity"}</strong></header><div className="opportunity-score"><strong>86</strong><span>{isZh ? "机会分" : "score"}</span></div><h4>{isZh ? "低预算广告结构可用于当前新品" : "Low-budget ad structure fits this launch"}</h4><p>{isZh ? "已结合 ACOS、毛利与新品阶段，建议继续核验 3 个关键主张。" : "Checked against ACOS, margin and launch stage; verify three claims next."}</p><div><span>广告优化</span><span>新品期</span><span>需核验</span></div></section>
+                  <div className="learning-pipeline-arrow"><span>→</span><small>{isZh ? "复核" : "REVIEW"}</small></div>
+                  <section className="learning-knowledge-result"><header><span>03</span><strong>{isZh ? "进入知识库" : "Enter knowledge"}</strong></header><div className="knowledge-result-orb"><i /><i /><span>✓</span></div><strong>{isZh ? "新品广告冷启动方法" : "Launch ad cold-start method"}</strong><small>{isZh ? "来源、适用范围与店铺证据已保留" : "Sources, scope and store evidence retained"}</small><b>{isZh ? "负责人已批准" : "OWNER APPROVED"}</b></section>
                 </div>
-                <ProductFrame src="/product/learning-radar.png" alt={t.features.learning.title} className="learning-frame" />
-              </div>
-              <div className="learning-flow">
-                {t.features.learning.flow.map((item, index) => <span key={item} className={index === 3 ? "is-final" : ""}><i>{["♡", "✦", "◎", "⌘"][index]}</i>{item}{index < 3 ? <b>→</b> : null}</span>)}
+                <div className="learning-guardrail"><span>✓</span><p><strong>{isZh ? "收藏不等于知识" : "A save is not knowledge"}</strong><small>{t.features.learning.rule}</small></p></div>
               </div>
             </div>
           </article>
@@ -515,20 +555,19 @@ export function LandingPage({ locale }: { locale: Locale }) {
             <article className="feature-block feature-office" id="feature-6">
               <FeatureHeading data={t.features.office} />
               <div className="feature-visual office-visual">
-                <ProductFrame src="/product/office-3d.png" alt={t.features.office.title} className="office-frame" />
-                <div className="office-modes">{t.features.office.modes.map((mode, index) => <span key={mode} className={index === 0 ? "is-active" : ""}><i>{["◫", "●", "↗"][index]}</i>{mode}</span>)}</div>
-                <div className="pet-presence"><span>{t.features.office.petStatus}</span><img src="/product/desktop-pet.png" alt={isZh ? "雨果AI 桌宠" : "Hugo AI desktop companion"} width="262" height="300" loading="lazy" decoding="async" /><i /></div>
-                <div className="presence-panel"><span><i className="live-dot" />3 AGENTS ONLINE</span><strong>{isZh ? "虚拟团队正在协作" : "Virtual team collaborating"}</strong></div>
+                <img className="office-world-only" src="/product/office-3d.png" alt={t.features.office.title} width="1440" height="920" loading="lazy" decoding="async" />
               </div>
             </article>
 
             <article className="feature-block feature-plugins" id="feature-7">
               <FeatureHeading data={t.features.ecosystem} />
               <div className="feature-visual plugin-visual">
-                <img src="/product/plugins.png" alt={t.features.ecosystem.title} width="1440" height="920" loading="lazy" decoding="async" />
-                <div className="connector-cloud">
-                  {t.features.ecosystem.connectors.map((item, index) => <span key={item} className={index < 4 ? "is-ready" : ""}><i>{item.charAt(0)}</i>{item}<b>{index < 4 ? "✓" : "+"}</b></span>)}
+                <div className="plugin-orbit orbit-one" /><div className="plugin-orbit orbit-two" />
+                <div className="plugin-ecosystem-core"><span className="mini-brand">H</span><strong>SELLER MCP HUB</strong><small>{isZh ? "统一连接与权限治理" : "Connections + governance"}</small><b><i className="live-dot" />8 CONNECTORS</b></div>
+                <div className="plugin-ecosystem-nodes">
+                  {t.features.ecosystem.connectors.map((item, index) => <span key={item} className={`node-${index + 1}`} style={{ "--i": index } as CSSProperties}><i>{item.charAt(0)}</i><strong>{item}</strong><small>{index < 4 ? (isZh ? "已连接" : "Connected") : (isZh ? "可接入" : "Available")}</small><b>{index < 4 ? "✓" : "+"}</b></span>)}
                 </div>
+                <div className="plugin-protocol-strip"><span>PLUGIN</span><i>→</i><span>MCP</span><i>→</i><span>SELLER HARNESS</span></div>
               </div>
             </article>
           </div>
