@@ -34,6 +34,9 @@ test("server-renders the bilingual Hugo AI Store Manager website", async () => {
   assert.match(html, /知识大脑/);
   assert.match(html, /插件与 MCP/);
   assert.match(html, /Seller Harness/);
+  assert.match(html, /问题交给谁/);
+  assert.match(html, /收藏只是信号/);
+  assert.match(html, /\/product\/office-3d\.png/);
   assert.match(html, /Amazon US/i);
   assert.match(html, /href="\/en"/);
   assert.match(html, /href="\/login"/);
@@ -47,6 +50,8 @@ test("server-renders the English marketing route", async () => {
   assert.match(html, /Codex for sellers/);
   assert.match(html, /Learning radar/i);
   assert.match(html, /Not a wrapper/);
+  assert.match(html, /See who owns the problem/);
+  assert.match(html, /A save is only a signal/);
   assert.match(html, /href="\/en\/login"/);
 });
 

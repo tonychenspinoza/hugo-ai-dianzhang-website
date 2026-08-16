@@ -38,7 +38,8 @@ const content = {
     newFlow: ["目标", "计划", "审批", "执行", "验证"],
     capabilityEyebrow: "8 CORE SYSTEMS",
     capabilityTitle: "一套真正为卖家生产环境设计的 AI 系统",
-    capabilityCopy: "每个能力都来自正在运行的产品界面。少讲概念，直接看 AI 如何接住真实经营工作。",
+    capabilityCopy: "以下画面全部来自当前后台版本。我们不只展示功能入口，更展示卖家如何从问题出发，看到分工、执行与验证结果。",
+    currentUi: "当前产品界面",
     featureLabels: [
       "运营中枢",
       "Skill 生态",
@@ -53,9 +54,9 @@ const content = {
       command: {
         index: "01",
         kicker: "卖家版 Codex",
-        title: "一句经营目标，调动所有工具",
-        copy: "AI 理解店铺上下文，自动拆解运营任务，在对话、任务、资料与真实业务工作台之间连续工作。",
-        bullets: ["多店铺上下文", "AI 自主规划", "结果统一归档"],
+        title: "从一句经营目标，落到每天自动运行的闭环",
+        copy: "AI 理解店铺上下文，组合 Skill、数据依赖与检查频率。卖家先审阅方案，再决定哪些环节可以进入观察或执行。",
+        bullets: ["目标自动拆解", "依赖与边界可见", "先观察再执行"],
       },
       skills: {
         index: "02",
@@ -74,16 +75,20 @@ const content = {
       taskboard: {
         index: "04",
         kicker: "HUMAN × AGENT OPS",
-        title: "一块看板，管理人和 AI 的所有工作",
-        copy: "从发现问题到准备、执行、检查和完成。任务有负责人、证据、截止时间、成功标准与完整执行轨迹。",
+        title: "问题交给谁、AI 做到哪、结果是否有效，一眼看懂",
+        copy: "卖家真正关心的不是任务数量，而是风险有没有被接住。每张卡片都回答业务对象、预计影响、负责人、下一步和验证状态。",
         stages: ["待安排", "准备开始", "处理中", "检查结果", "已完成"],
+        journey: ["发现经营风险", "人或 AI 接手", "执行并保留证据", "回读数据验证"],
+        journeyMeta: ["13 天后可能断货", "负责人和截止时间明确", "下一步始终可见", "有效后才算完成"],
       },
       learning: {
         index: "05",
         kicker: "LEARNING RADAR",
-        title: "把点赞收藏，真正变成你的经营知识",
-        copy: "公众号、B 站、抖音、视频号与团队分享先去重、提炼，再结合真实店铺数据核验。杜绝“码来主义”。",
+        title: "收藏只是信号，核验通过才成为经营知识",
+        copy: "公众号、B 站、抖音、视频号与团队分享先去重、提炼，再与店铺事实交叉验证；最后由负责人复核入脑，杜绝“码来主义”。",
         flow: ["点赞 / 收藏", "AI 提炼", "店铺核验", "进入知识库"],
+        sources: ["微信公众号", "B 站", "抖音", "视频号", "团队分享"],
+        rule: "未经来源、适用范围与店铺数据验证的内容，不会被 AI 店长引用。",
       },
       office: {
         index: "06",
@@ -92,6 +97,7 @@ const content = {
         copy: "AI 店长与虚拟员工把任务状态映射为可感知的空间：工作、等待审批、异常和完成，一眼可见。",
         stations: ["广告席", "Listing 席", "库存席"],
         petStatus: "正在为店铺工作",
+        modes: ["3D 店铺空间", "桌宠常驻", "任务状态空间化"],
       },
       ecosystem: {
         index: "07",
@@ -159,7 +165,8 @@ const content = {
     newFlow: ["Goal", "Plan", "Approve", "Execute", "Verify"],
     capabilityEyebrow: "8 CORE SYSTEMS",
     capabilityTitle: "A real AI system for seller production environments",
-    capabilityCopy: "Every capability below comes from a working product surface. Less concept. More real operations.",
+    capabilityCopy: "Every screen below comes from the current product. We show not just where features live, but how a seller moves from a problem to ownership, execution and verified results.",
+    currentUi: "Current product UI",
     featureLabels: [
       "Ops cockpit",
       "Skill ecosystem",
@@ -174,9 +181,9 @@ const content = {
       command: {
         index: "01",
         kicker: "CODEX FOR SELLERS",
-        title: "One operating goal mobilizes every tool",
-        copy: "AI understands store context, decomposes the work, and moves continuously between conversations, tasks, evidence and real business workbenches.",
-        bullets: ["Multi-store context", "Agentic planning", "Unified evidence"],
+        title: "Turn one operating goal into a loop that runs every day",
+        copy: "AI understands store context, composes Skills, data dependencies and review cadence. Sellers inspect the plan before choosing what may observe or execute.",
+        bullets: ["Goal decomposition", "Visible dependencies", "Observe before execute"],
       },
       skills: {
         index: "02",
@@ -195,16 +202,20 @@ const content = {
       taskboard: {
         index: "04",
         kicker: "HUMAN × AGENT OPS",
-        title: "One board for every human and AI task",
-        copy: "From signal to preparation, execution, review and done. Every task has an owner, evidence, due date, success criteria and a full execution trail.",
+        title: "See who owns the problem, what AI is doing and whether it worked",
+        copy: "Sellers do not care about task volume—they care whether risk is handled. Every card exposes the business object, impact, owner, next action and verification state.",
         stages: ["Triage", "Ready", "Working", "Verify", "Done"],
+        journey: ["Detect business risk", "Human or AI owns it", "Execute with evidence", "Read back and verify"],
+        journeyMeta: ["Stockout risk in 13 days", "Owner and due date clear", "The next action stays visible", "Done only after proof"],
       },
       learning: {
         index: "05",
         kicker: "LEARNING RADAR",
-        title: "Turn saved content into knowledge you can actually use",
-        copy: "WeChat, Bilibili, Douyin, video channels and team shares are deduplicated, distilled, then checked against your live store—not dumped into a read-later pile.",
+        title: "A save is only a signal. Verification turns it into knowledge.",
+        copy: "WeChat, Bilibili, Douyin, video channels and team shares are deduplicated, distilled and checked against store facts—then reviewed by a responsible owner before entering the brain.",
         flow: ["Like / Save", "AI distills", "Store check", "Knowledge"],
+        sources: ["WeChat", "Bilibili", "Douyin", "Channels", "Team shares"],
+        rule: "Content without verified sources, scope and store evidence is never cited by the AI COO.",
       },
       office: {
         index: "06",
@@ -213,6 +224,7 @@ const content = {
         copy: "Your AI COO and virtual specialists turn working, waiting, warnings and completions into a spatial experience you can understand at a glance.",
         stations: ["Ads desk", "Listing desk", "Inventory desk"],
         petStatus: "Working on your store",
+        modes: ["3D store space", "Always-on companion", "Spatial task states"],
       },
       ecosystem: {
         index: "07",
@@ -272,6 +284,7 @@ function ProductFrame({ src, alt, className = "", eager = false }: { src: string
         <span className="frame-dot" />
         <span className="frame-dot" />
         <span className="frame-address">app.hugo.ai / seller-workspace</span>
+        <span className="frame-live"><i />CURRENT UI</span>
       </div>
       <div className="frame-media">
         <img src={src} alt={alt} width="1440" height="900" loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : "auto"} decoding="async" />
@@ -391,7 +404,7 @@ export function LandingPage({ locale }: { locale: Locale }) {
           <article className="feature-block feature-command" id="feature-1">
             <FeatureHeading data={t.features.command} />
             <div className="feature-visual command-visual">
-              <ProductFrame src="/product/workspace.png" alt={t.features.command.title} />
+              <ProductFrame src="/product/automation-center.png" alt={t.features.command.title} />
               <div className="context-stack">
                 {t.features.command.bullets.map((item, index) => <span key={item}><i>{["◎", "✦", "✓"][index]}</i>{item}</span>)}
               </div>
@@ -420,22 +433,32 @@ export function LandingPage({ locale }: { locale: Locale }) {
 
           <article className="feature-block feature-taskboard" id="feature-4">
             <FeatureHeading data={t.features.taskboard} />
+            <div className="task-journey" aria-label={isZh ? "从风险发现到结果验证" : "From risk detection to verification"}>
+              {t.features.taskboard.journey.map((step, index) => <div key={step} className={index === 2 ? "is-active" : ""}>
+                <span>0{index + 1}</span><strong>{step}</strong><small>{t.features.taskboard.journeyMeta[index]}</small>{index < 3 ? <b>→</b> : null}
+              </div>)}
+            </div>
             <div className="feature-visual board-visual">
               <ProductFrame src="/product/taskboard.png" alt={t.features.taskboard.title} />
-              <div className="board-stages">
-                {t.features.taskboard.stages.map((stage, index) => <span key={stage} className={index === 2 ? "is-live" : ""}><i />{stage}<b>{[3, 4, 2, 1, 12][index]}</b></span>)}
-              </div>
+              <div className="board-proof"><span className="live-dot" /><strong>{isZh ? "4 个经营问题正在协同推进" : "4 operating issues are moving"}</strong><small>{isZh ? "每一步都有负责人、影响金额和下一步" : "Every step exposes owner, impact and next action"}</small></div>
             </div>
           </article>
 
           <article className="feature-block feature-learning" id="feature-5">
             <FeatureHeading data={t.features.learning} />
             <div className="feature-visual learning-visual">
-              <div className="radar-orb"><i /><i /><i /><span>RADAR</span></div>
+              <div className="learning-story">
+                <div className="learning-intake">
+                  <div className="radar-orb"><i /><i /><i /><span>RADAR</span></div>
+                  <p>{isZh ? "输入信号" : "INPUT SIGNALS"}</p>
+                  <div className="learning-sources">{t.features.learning.sources.map((item) => <span key={item}>{item}</span>)}</div>
+                  <div className="learning-rule"><b>{isZh ? "收藏 ≠ 知识" : "SAVE ≠ KNOWLEDGE"}</b><span>{t.features.learning.rule}</span></div>
+                </div>
+                <ProductFrame src="/product/learning-radar.png" alt={t.features.learning.title} className="learning-frame" />
+              </div>
               <div className="learning-flow">
                 {t.features.learning.flow.map((item, index) => <span key={item} className={index === 3 ? "is-final" : ""}><i>{["♡", "✦", "◎", "⌘"][index]}</i>{item}{index < 3 ? <b>→</b> : null}</span>)}
               </div>
-              <ProductFrame src="/product/learning-radar.png" alt={t.features.learning.title} className="learning-frame" />
             </div>
           </article>
 
@@ -443,11 +466,8 @@ export function LandingPage({ locale }: { locale: Locale }) {
             <article className="feature-block feature-office" id="feature-6">
               <FeatureHeading data={t.features.office} />
               <div className="feature-visual office-visual">
-                <div className="office-sky"><i /><i /></div>
-                <div className="office-floor" />
-                <div className="office-stations">
-                  {t.features.office.stations.map((station, index) => <div key={station} className={`office-station station-${index + 1}`}><span>{station}</span><i className="station-screen" /><b className="station-desk" /></div>)}
-                </div>
+                <ProductFrame src="/product/office-3d.png" alt={t.features.office.title} className="office-frame" />
+                <div className="office-modes">{t.features.office.modes.map((mode, index) => <span key={mode} className={index === 0 ? "is-active" : ""}><i>{["◫", "●", "↗"][index]}</i>{mode}</span>)}</div>
                 <div className="pet-presence"><span>{t.features.office.petStatus}</span><img src="/product/desktop-pet.png" alt={isZh ? "雨果AI 桌宠" : "Hugo AI desktop companion"} width="262" height="300" loading="lazy" decoding="async" /><i /></div>
                 <div className="presence-panel"><span><i className="live-dot" />3 AGENTS ONLINE</span><strong>{isZh ? "虚拟团队正在协作" : "Virtual team collaborating"}</strong></div>
               </div>
