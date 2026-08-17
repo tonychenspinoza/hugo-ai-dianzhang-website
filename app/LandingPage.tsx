@@ -85,27 +85,27 @@ const content = {
       },
       skills: {
         index: "02",
-        kicker: "Seller Skills",
-        title: "把经营方法，变成每天真正运行的 Skill",
-        copy: "每日经营检查、新品上架 30 天计划、广告优化……AI 不只保存方法，而是按步骤调用数据、生成报告、请求审批并验证结果。",
-        pills: ["每日经营检查", "新品上架 30 天", "广告优化", "+ 自建 Skill"],
+        kicker: "SELLER SKILL ECOSYSTEM",
+        title: "共建卖家 Skill 生态，让好方法被复用、被分润",
+        copy: "官方、服务商和一线跨境卖家都能开发、发布与组合经营 Skill。每次调用都有版本、评价和执行证据；通过验证的好方法被更多卖家使用，创作者按规则持续分润。",
+        pills: ["开发 Skill", "平台验证", "发布组合", "调用分润"],
       },
       knowledge: {
         index: "03",
         kicker: "HUGO NEURAL CORE",
-        title: "会生长的卖家知识大脑",
-        copy: "Amazon 政策、ERP 事实、团队经验和执行结果形成可检索、可解释、可追溯的经营知识网络。",
+        title: "从静态知识库，升级为卖家神经网络",
+        copy: "把文档、Amazon 政策、ERP 事实和团队经验升级为相互关联的知识库架构。每次检索保留来源，每次执行回写结果，逐步形成理解店铺关系与经营因果的卖家大脑。",
         stats: ["117 神经元", "386 条连接", "自动路由开启"],
         nodes: ["Amazon 政策", "ERP 事实", "广告实验", "Listing 经验"],
       },
       taskboard: {
         index: "04",
-        kicker: "HUMAN × AGENT OPS",
-        title: "问题交给谁、AI 做到哪、结果是否有效，一眼看懂",
-        copy: "卖家真正关心的不是任务数量，而是风险有没有被接住。每张卡片都回答业务对象、预计影响、负责人、下一步和验证状态。",
+        kicker: "AI TASKBOARD · AUDIT TRAIL",
+        title: "任务看板，重构 AI 时代的企业管理",
+        copy: "AI 的每次分析、工具调用和执行都留下可追溯记录：谁发起、调用了什么、谁审批、结果如何。员工依据 AI 调用记录接手任务，日报、周报与总体经营进度自动对齐。",
         stages: ["待安排", "准备开始", "处理中", "检查结果", "已完成"],
-        journey: ["发现经营风险", "人或 AI 接手", "执行并保留证据", "回读数据验证"],
-        journeyMeta: ["13 天后可能断货", "负责人和截止时间明确", "下一步始终可见", "有效后才算完成"],
+        journey: ["AI 发现并拆解", "负责人接手", "审批后执行", "结果与报告对齐"],
+        journeyMeta: ["保留分析与调用依据", "员工、Agent 与截止时间明确", "每一步都有审批和证据", "日报周报回到总体目标"],
       },
       learning: {
         index: "05",
@@ -299,27 +299,27 @@ const content = {
       },
       skills: {
         index: "02",
-        kicker: "SELLER SKILLS",
-        title: "Turn operating methods into Skills that actually run every day",
-        copy: "Daily operating checks, 30-day launch plans and ad optimization do more than store knowledge—AI reads data, produces reports, requests approval and verifies each outcome.",
-        pills: ["Daily operating check", "30-day launch", "Ad optimization", "+ Build a Skill"],
+        kicker: "SELLER SKILL ECOSYSTEM",
+        title: "Build the Seller Skill ecosystem—and share in its value",
+        copy: "Operators, partners and service providers can build, publish and combine operating Skills. Every run carries a version, rating and execution proof; verified methods reach more sellers while creators earn from usage.",
+        pills: ["Build", "Validate", "Publish", "Earn"],
       },
       knowledge: {
         index: "03",
         kicker: "HUGO NEURAL CORE",
-        title: "A seller knowledge brain that keeps growing",
-        copy: "Amazon policy, ERP facts, team experience and execution outcomes become a searchable, explainable and traceable operating graph.",
+        title: "Upgrade static knowledge into a seller neural network",
+        copy: "Documents, Amazon policy, ERP facts and team experience become an interconnected knowledge architecture. Every retrieval keeps its source and every execution writes back outcomes, building a brain that understands store relationships and operating cause-and-effect.",
         stats: ["117 neurons", "386 synapses", "Auto-routing on"],
         nodes: ["Amazon policy", "ERP facts", "Ad experiments", "Listing lessons"],
       },
       taskboard: {
         index: "04",
-        kicker: "HUMAN × AGENT OPS",
-        title: "See who owns the problem, what AI is doing and whether it worked",
-        copy: "Sellers do not care about task volume—they care whether risk is handled. Every card exposes the business object, impact, owner, next action and verification state.",
+        kicker: "AI TASKBOARD · AUDIT TRAIL",
+        title: "The task board for managing an AI-native company",
+        copy: "Every analysis, tool call and action leaves a trace: who initiated it, what AI invoked, who approved it and what changed. Employees take over from the AI record while daily and weekly reports stay aligned with company goals.",
         stages: ["Triage", "Ready", "Working", "Verify", "Done"],
-        journey: ["Detect business risk", "Human or AI owns it", "Execute with evidence", "Read back and verify"],
-        journeyMeta: ["Stockout risk in 13 days", "Owner and due date clear", "The next action stays visible", "Done only after proof"],
+        journey: ["AI detects and decomposes", "Owner takes over", "Approve and execute", "Align results and reports"],
+        journeyMeta: ["Analysis and calls retained", "Human, agent and due date clear", "Approval and evidence at each step", "Daily and weekly reports map to goals"],
       },
       learning: {
         index: "05",
@@ -694,12 +694,17 @@ export function LandingPage({ locale }: { locale: Locale }) {
             <article className="feature-block feature-skills" id="feature-2">
               <FeatureHeading data={t.features.skills} />
               <div className="feature-visual skill-method-visual">
-                <div className="skill-method-toolbar"><span><i className="live-dot" />HUGO SELLER SKILLS</span><strong>{isZh ? "经营方法正在运行" : "PLAYBOOKS RUNNING"}</strong></div>
+                <div className="skill-method-toolbar"><span><i className="live-dot" />HUGO SELLER SKILLS</span><strong>{isZh ? "开放共建 · 调用即分润" : "BUILD · RUN · EARN"}</strong></div>
+                <div className="skill-market-stats">
+                  <span><small>{isZh ? "生态创作者" : "Creators"}</small><strong>42</strong></span>
+                  <span><small>{isZh ? "已验证 Skill" : "Verified Skills"}</small><strong>128</strong></span>
+                  <span><small>{isZh ? "本月成功调用" : "Successful runs"}</small><strong>8,640</strong></span>
+                </div>
                 <div className="skill-method-tabs">{t.features.skills.pills.map((item, index) => <span key={item} className={index === 0 ? "is-active" : index === 3 ? "is-create" : ""}><i>{index === 3 ? "+" : `0${index + 1}`}</i>{item}</span>)}</div>
                 <div className="skill-method-screen"><img src="/product/skill-operating-analysis-latest.png" alt={t.features.skills.title} width="1822" height="979" loading="lazy" decoding="async" /><div className="skill-run-status"><span className="mini-brand">H</span><p><strong>{isZh ? "每日经营检查已完成" : "Daily operating check complete"}</strong><small>{isZh ? "7 项检查 · 2 条经营建议 · 报告已生成" : "7 checks · 2 recommendations · report created"}</small></p><b>VERIFIED</b></div></div>
                 <div className="skill-method-proof">
-                  <article><span>01</span><div><strong>{isZh ? "每日经营检查" : "Daily operating check"}</strong><small>{isZh ? "账户、订单、Listing、广告、库存与利润" : "Account, orders, listings, ads, stock and margin"}</small></div><b>{isZh ? "每天 09:00" : "DAILY 09:00"}</b></article>
-                  <article><span>02</span><div><strong>{isZh ? "新品上架 30 天计划" : "30-day launch plan"}</strong><small>{isZh ? "从准备、发布到可售验证与持续巡检" : "Prepare, publish, verify and continuously inspect"}</small></div><b>{isZh ? "19 个动作" : "19 ACTIONS"}</b></article>
+                  <article><span>01</span><div><strong>{isZh ? "卖家开发并发布" : "Seller builds and publishes"}</strong><small>{isZh ? "把一线经营经验封装为可组合、可验证的 Skill" : "Package field experience into composable, verifiable Skills"}</small></div><b>{isZh ? "版本与评价可见" : "VERSIONED"}</b></article>
+                  <article><span>02</span><div><strong>{isZh ? "成功调用后分润" : "Earn from successful runs"}</strong><small>{isZh ? "按调用、完成质量与结果验证记录贡献收益" : "Reward usage, completion quality and verified outcomes"}</small></div><b>{isZh ? "贡献可结算" : "SETTLED"}</b></article>
                 </div>
               </div>
             </article>
@@ -710,6 +715,9 @@ export function LandingPage({ locale }: { locale: Locale }) {
                 <img src="/product/knowledge-brain-3d.png" alt={t.features.knowledge.title} width="1440" height="920" loading="lazy" decoding="async" />
                 <div className="neural-space-label"><span className="live-dot" /><strong>HUGO NEURAL CORE</strong><small>{t.features.knowledge.stats[0]} · {t.features.knowledge.stats[1]}</small></div>
                 <div className="neural-node-labels">{t.features.knowledge.nodes.map((item, index) => <span key={item} className={`node-${index + 1}`}><i />{item}</span>)}</div>
+                <div className="neural-architecture-rail">
+                  {[isZh ? "事实层" : "Facts", isZh ? "关系层" : "Relations", isZh ? "推理层" : "Reasoning", isZh ? "反馈层" : "Feedback"].map((item, index) => <span key={item}><i>0{index + 1}</i><strong>{item}</strong>{index < 3 ? <b>→</b> : null}</span>)}
+                </div>
               </div>
             </article>
           </div>
@@ -721,9 +729,15 @@ export function LandingPage({ locale }: { locale: Locale }) {
                 <span>0{index + 1}</span><strong>{step}</strong><small>{t.features.taskboard.journeyMeta[index]}</small>{index < 3 ? <b>→</b> : null}
               </div>)}
             </div>
+            <div className="task-control-summary" aria-label={isZh ? "AI 任务审计摘要" : "AI task audit summary"}>
+              <span><small>{isZh ? "AI 调用记录" : "AI call log"}</small><strong>18 {isZh ? "条可追溯" : "traceable"}</strong></span>
+              <span><small>{isZh ? "审批记录" : "Approvals"}</small><strong>6 {isZh ? "项已留档" : "recorded"}</strong></span>
+              <span><small>{isZh ? "本周总进度" : "Weekly progress"}</small><strong>+12%</strong></span>
+              <span><small>{isZh ? "自动报告" : "Auto reports"}</small><strong>{isZh ? "日报已生成" : "Daily report ready"}</strong></span>
+            </div>
             <div className="feature-visual board-visual">
               <ProductFrame src="/product/taskboard.png" alt={t.features.taskboard.title} />
-              <div className="board-proof"><span className="live-dot" /><strong>{isZh ? "4 个经营问题正在协同推进" : "4 operating issues are moving"}</strong><small>{isZh ? "每一步都有负责人、影响金额和下一步" : "Every step exposes owner, impact and next action"}</small></div>
+              <div className="board-proof"><span className="live-dot" /><strong>{isZh ? "每一次 AI 执行都能回放" : "Every AI action can be replayed"}</strong><small>{isZh ? "调用、审批、负责人、证据与结果完整留痕" : "Calls, approvals, owners, evidence and outcomes retained"}</small></div>
             </div>
           </article>
 

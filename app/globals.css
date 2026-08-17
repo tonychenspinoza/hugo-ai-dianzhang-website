@@ -4845,3 +4845,261 @@ input:focus-visible {
   .full-app-sidecar .shipment-list > div { min-height: 16px; padding: 0 3px; gap: 2px; font-size: 3px; }
   .full-app-sidecar .shipment-list > header { min-height: 13px; }
 }
+
+/* V14 — restrained product editorial system */
+:root {
+  --ink: #111210;
+  --muted: #696d67;
+  --paper: #f7f7f3;
+  --paper-2: #efefea;
+  --surface: #fcfcf9;
+  --line: rgba(17, 19, 16, 0.11);
+  --orange: #f25f2b;
+  --orange-soft: #f49a72;
+  --lime: #b7d887;
+  --cyan: #91b8c2;
+  --blue: #8e9bb7;
+  --green: #318365;
+  --dark: #0d0f0d;
+  --dark-2: #141613;
+  --radius: 24px;
+}
+
+body { background: var(--paper); }
+.section-shell { width: min(1280px, calc(100% - 48px)); }
+.eyebrow { margin-bottom: 16px; letter-spacing: .14em; }
+.capabilities { padding: 136px 0; background: #f0f0eb; }
+.capabilities-intro { max-width: 860px; }
+.section-intro h2,
+.ecosystem-copy h2,
+.closing h2 { font-size: clamp(42px, 5vw, 70px); }
+.section-intro > p:last-child,
+.ecosystem-copy > p:last-child { font-size: 16px; line-height: 1.8; }
+
+.feature-index {
+  margin: 52px 0 64px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255,255,255,.5);
+}
+.feature-index a { border-top: 0; border-left: 0; background: transparent; }
+.feature-index a:hover { background: #fff; }
+
+.feature-block {
+  margin-top: 18px;
+  padding: 48px;
+  border-color: var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 1px 0 rgba(17,19,16,.02);
+}
+.feature-heading { max-width: 690px; }
+.feature-number {
+  top: 2px;
+  right: auto;
+  left: 0;
+  color: #a5a8a1;
+}
+.feature-heading .eyebrow { min-height: 13px; padding-left: 34px; }
+.feature-heading h3 {
+  font-size: clamp(34px, 3vw, 46px);
+  font-weight: 630;
+  line-height: 1.1;
+  letter-spacing: -.05em;
+}
+.locale-zh .feature-heading h3 {
+  font-weight: 650;
+  line-height: 1.14;
+  letter-spacing: -.055em;
+}
+.feature-copy { max-width: 650px; margin-top: 18px; font-size: 15px; line-height: 1.8; }
+.feature-visual { margin-top: 36px; }
+
+.feature-command,
+.feature-knowledge,
+.feature-learning,
+.feature-office,
+.feature-harness { background-color: #0d100d; }
+.feature-command { background: radial-gradient(circle at 84% 8%, rgba(242,95,43,.12), transparent 24%), #0d100d; }
+.feature-learning { background: radial-gradient(circle at 84% 7%, rgba(145,184,194,.09), transparent 26%), #0d100d; }
+.feature-taskboard { background: #f8f8f5; }
+
+.feature-pair { gap: 18px; }
+.feature-pair .feature-block {
+  min-height: 860px;
+  padding: 42px;
+  display: flex;
+  flex-direction: column;
+}
+.feature-pair .feature-heading { max-width: none; }
+.feature-pair .feature-visual { margin-top: auto; }
+
+.skill-method-visual {
+  min-height: 530px;
+  overflow: hidden;
+  border-color: rgba(17,19,16,.11);
+  border-radius: 16px;
+  background: #f1f2ef;
+  box-shadow: none;
+}
+.skill-method-toolbar { height: 44px; padding-inline: 14px; background: #151714; }
+.skill-method-toolbar > span { font-size: 7px; }
+.skill-method-toolbar > strong { color: rgba(255,255,255,.62); font-size: 6px; }
+.skill-market-stats {
+  min-height: 64px;
+  padding: 9px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 7px;
+  border-bottom: 1px solid rgba(24,28,24,.08);
+  background: #fafaf8;
+}
+.skill-market-stats span {
+  min-width: 0;
+  padding: 8px 10px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 6px;
+  border: 1px solid rgba(23,27,23,.08);
+  border-radius: 9px;
+  background: white;
+}
+.skill-market-stats small { color: #858a83; font-size: 6px; }
+.skill-market-stats strong { color: #232622; font-size: 14px; }
+.skill-market-stats span:last-child strong { color: var(--orange); }
+.skill-method-tabs { min-height: 52px; padding: 7px 9px; background: #f7f8f5; }
+.skill-method-tabs span { font-size: 6.5px; }
+.skill-method-tabs span.is-create { color: #252825; border-color: rgba(23,27,23,.08); background: white; }
+.skill-method-screen { height: 250px; }
+.skill-method-screen > img { filter: saturate(.82) contrast(.98); }
+.skill-run-status { background: rgba(18,20,18,.92); }
+.skill-run-status > b { color: #c4dc9f; background: rgba(183,216,135,.08); }
+.skill-method-proof { padding: 9px; gap: 8px; }
+.skill-method-proof article { min-height: 82px; border-radius: 10px; background: white; }
+.skill-method-proof article strong { font-size: 7.5px; }
+.skill-method-proof article small { font-size: 6px; }
+
+.feature-knowledge .feature-copy { color: rgba(255,255,255,.6); }
+.feature-knowledge .feature-number { color: rgba(255,255,255,.38); }
+.neural-card {
+  min-height: 545px;
+  margin: 36px -42px -42px;
+  border-top-color: rgba(255,255,255,.08);
+  background: #040807;
+}
+.neural-card img {
+  width: 220%;
+  opacity: .86;
+  filter: saturate(.78) contrast(1.04);
+  transform: translate(-25%, -43%);
+}
+.neural-card::after {
+  background: radial-gradient(circle at 50% 45%, transparent 0 25%, rgba(2,6,6,.18) 58%, rgba(3,6,5,.9) 100%), linear-gradient(to bottom, rgba(3,7,6,.58), transparent 24%, transparent 64%, #050806 100%);
+}
+.neural-space-label { border-color: rgba(255,255,255,.12); background: rgba(7,10,9,.76); }
+.neural-node-labels span { border-color: rgba(255,255,255,.12); background: rgba(7,10,9,.72); }
+.neural-node-labels i,
+.neural-node-labels .node-2 i,
+.neural-node-labels .node-4 i { background: #d0d8c3; box-shadow: 0 0 12px rgba(208,216,195,.55); }
+.neural-node-labels .node-3 { bottom: 32%; }
+.neural-node-labels .node-4 { bottom: 26%; }
+.neural-architecture-rail {
+  position: absolute;
+  z-index: 5;
+  right: 18px;
+  bottom: 18px;
+  left: 18px;
+  min-height: 64px;
+  padding: 7px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 6px;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 12px;
+  background: rgba(10,13,11,.8);
+  backdrop-filter: blur(16px);
+}
+.neural-architecture-rail span {
+  position: relative;
+  min-width: 0;
+  padding: 8px 9px;
+  display: grid;
+  align-content: center;
+  gap: 5px;
+  border-radius: 8px;
+  background: rgba(255,255,255,.035);
+}
+.neural-architecture-rail i { color: #8d938a; font: 700 5px/1 "SFMono-Regular", Consolas, monospace; font-style: normal; }
+.neural-architecture-rail strong { color: rgba(255,255,255,.78); font-size: 7px; }
+.neural-architecture-rail b { position: absolute; top: 50%; right: -7px; color: rgba(255,255,255,.23); font-size: 8px; transform: translateY(-50%); }
+
+.feature-taskboard { min-height: 1050px; }
+.task-journey { margin-top: 32px; overflow: hidden; border-radius: 14px; box-shadow: none; }
+.task-journey > div { min-height: 96px; padding: 17px 20px; }
+.task-journey > div.is-active { background: #fff5ef; }
+.task-control-summary {
+  margin-top: 12px;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 7px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #efefeb;
+}
+.task-control-summary span {
+  min-width: 0;
+  min-height: 54px;
+  padding: 9px 11px;
+  display: grid;
+  align-content: center;
+  gap: 5px;
+  border-radius: 9px;
+  background: rgba(255,255,255,.72);
+}
+.task-control-summary small { color: #898d86; font-size: 7px; }
+.task-control-summary strong { overflow: hidden; color: #282b27; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.board-visual { margin-top: 26px; }
+.board-visual .product-frame { border-radius: 16px 16px 0 0; box-shadow: 0 24px 60px rgba(29,30,26,.1); }
+.board-proof { border-radius: 11px; box-shadow: 0 16px 38px rgba(22,24,20,.12); }
+
+.product-frame,
+.learning-taskboard-ui,
+.office-visual,
+.plugin-visual,
+.skill-loop-canvas { border-radius: 16px; }
+.platform-stage-viewport { border-radius: 16px; box-shadow: 0 22px 58px rgba(30,34,28,.1); }
+.platform-real-screen { filter: saturate(.9) contrast(.99); }
+
+@media (max-width: 900px) {
+  .feature-pair .feature-block { min-height: auto; }
+  .feature-pair .feature-visual { margin-top: 34px; }
+  .neural-card { min-height: 520px; }
+  .task-control-summary { grid-template-columns: repeat(2,1fr); }
+}
+
+@media (max-width: 620px) {
+  .section-shell { width: min(100% - 28px, 1280px); }
+  .capabilities { padding: 92px 0; }
+  .feature-block { padding: 28px 22px; border-radius: 18px; }
+  .feature-heading h3 { font-size: 32px; }
+  .feature-copy { font-size: 14px; line-height: 1.75; }
+  .feature-pair .feature-block { padding: 28px 22px; }
+  .skill-market-stats { grid-template-columns: 1fr; }
+  .skill-market-stats span { min-height: 44px; }
+  .skill-method-visual { min-height: 620px; }
+  .skill-method-tabs { grid-template-columns: repeat(2,1fr); }
+  .skill-method-screen { height: 235px; }
+  .skill-method-proof { grid-template-columns: 1fr; }
+  .neural-card { min-height: 500px; margin: 32px -22px -28px; }
+  .neural-card img { width: 265%; transform: translate(-31%, -40%); }
+  .neural-node-labels .node-4 { bottom: 31%; }
+  .neural-architecture-rail { right: 10px; bottom: 10px; left: 10px; grid-template-columns: repeat(2,1fr); }
+  .task-journey { grid-template-columns: 1fr 1fr; }
+  .task-journey > div { min-height: 88px; border-bottom: 1px solid rgba(25,27,23,.08); }
+  .task-journey b { display: none; }
+  .task-control-summary { grid-template-columns: 1fr 1fr; }
+  .task-control-summary strong { font-size: 9px; }
+}
