@@ -38,12 +38,13 @@ test("server-renders the bilingual Hugo AI Store Manager website", async () => {
   assert.match(html, /点赞与收藏自动进入/);
   assert.match(html, /\/product\/office-3d\.png/);
   assert.match(html, /Amazon US/i);
-  assert.match(html, /卖家经营后台/);
+  assert.match(html, /Amazon 卖家后台/);
   assert.match(html, /买家前台/);
   assert.match(html, /同一店铺上下文/);
   assert.match(html, /browser-workspace\.png/);
   assert.match(html, /amazon-storefront-real\.png/);
-  assert.match(html, /真实业务页面/);
+  assert.match(html, /amazon-seller-central-real\.png/);
+  assert.match(html, /HUGO WEB SIDECAR/);
   assert.match(html, /经营浏览器侧栏/);
   assert.match(html, /领星 ERP/);
   assert.match(html, /每日经营闭环/);
@@ -67,8 +68,9 @@ test("server-renders the English marketing route", async () => {
   assert.match(html, /Seller backend/);
   assert.match(html, /Buyer storefront/);
   assert.match(html, /One store context/);
-  assert.match(html, /REAL BUSINESS SURFACES/);
+  assert.match(html, /TWO LIVE PAGES/);
   assert.match(html, /amazon-storefront-real\.png/);
+  assert.match(html, /amazon-seller-central-real\.png/);
   assert.match(html, /Operations browser sidecar/);
   assert.match(html, /DAILY OPS LOOP/);
   assert.match(html, /Operating Learning Radar/);

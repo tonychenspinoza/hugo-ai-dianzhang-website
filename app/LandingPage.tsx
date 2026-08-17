@@ -29,14 +29,14 @@ const content = {
     heroSteps: ["读取广告与利润事实", "生成可审阅调价方案", "等待你批准后执行"],
     context: "LIVE STORE CONTEXT",
     browserStory: {
-      eyebrow: "CO-BROWSE · 真实业务页面",
+      eyebrow: "HUGO WEB SIDECAR · 双页面切换",
       title: "卖家后台 + 买家前台",
-      seller: "卖家经营后台",
-      sellerMeta: "Hugo AI Workspace · 已连接",
+      seller: "Amazon 卖家后台",
+      sellerMeta: "Seller Central · 网页边栏",
       buyer: "买家前台",
-      buyerMeta: "Amazon.com · 实时页面",
+      buyerMeta: "Amazon.com · 网页边栏",
       sync: "同一店铺上下文",
-      contextValue: "SELLER WORKSPACE ↔ AMAZON.COM",
+      contextValue: "SELLER CENTRAL ↔ AMAZON.COM",
       flow: ["读取后台事实", "核验前台页面", "审批后执行"],
     },
     platformEyebrow: "ONE COMMAND CENTER",
@@ -178,14 +178,14 @@ const content = {
     heroSteps: ["Read ads and profit facts", "Draft a reviewable bid plan", "Execute after your approval"],
     context: "LIVE STORE CONTEXT",
     browserStory: {
-      eyebrow: "CO-BROWSE · REAL BUSINESS SURFACES",
+      eyebrow: "HUGO WEB SIDECAR · TWO LIVE PAGES",
       title: "Seller backend + storefront",
-      seller: "Seller backend",
-      sellerMeta: "Hugo AI Workspace · connected",
+      seller: "Amazon seller backend",
+      sellerMeta: "Seller Central · web sidecar",
       buyer: "Buyer storefront",
-      buyerMeta: "Amazon.com · live page",
+      buyerMeta: "Amazon.com · web sidecar",
       sync: "One store context",
-      contextValue: "SELLER WORKSPACE ↔ AMAZON.COM",
+      contextValue: "SELLER CENTRAL ↔ AMAZON.COM",
       flow: ["Read backend facts", "Verify storefront", "Execute after approval"],
     },
     platformEyebrow: "ONE COMMAND CENTER",
@@ -402,25 +402,28 @@ export function LandingPage({ locale }: { locale: Locale }) {
           <div className="hero-orbit orbit-two" aria-hidden="true" />
           <div className="context-chip"><span className="live-dot" />{t.context}<strong>{t.browserStory.contextValue}</strong></div>
           <ProductFrame src="/product/browser-workspace.png" alt={isZh ? "雨果AI 店长同时打开卖家后台与买家前台" : "Hugo AI with seller backend and buyer storefront open together"} className="hero-product" eager>
-            <div className="real-cobrowse" aria-label={t.browserStory.title}>
-              <div className="real-surface-badge">
-                <span>01</span>
-                <div><small>SELLER WORKSPACE</small><strong>{t.browserStory.seller}</strong><em>{t.browserStory.sellerMeta}</em></div>
-                <i>✓</i>
+            <aside className="workspace-web-sidecar" aria-label={t.browserStory.title}>
+              <input className="web-sidecar-toggle is-seller-toggle" type="radio" name={`hero-sidecar-${locale}`} id={`hero-seller-${locale}`} defaultChecked />
+              <input className="web-sidecar-toggle is-storefront-toggle" type="radio" name={`hero-sidecar-${locale}`} id={`hero-storefront-${locale}`} />
+              <header className="web-sidecar-head"><div><small>HUGO WEB SIDECAR</small><strong>{isZh ? "网页边栏" : "Web sidecar"}</strong></div><b><i className="live-dot" />2 LIVE</b></header>
+              <div className="web-sidecar-tabs">
+                <label htmlFor={`hero-seller-${locale}`}><span>01</span><div><strong>{isZh ? "卖家后台" : "Seller Central"}</strong><small>sellercentral.amazon.com</small></div></label>
+                <label htmlFor={`hero-storefront-${locale}`}><span>02</span><div><strong>{isZh ? "买家前台" : "Storefront"}</strong><small>amazon.com</small></div></label>
               </div>
-              <div className="real-storefront-window">
-                <div className="real-browser-bar">
-                  <span /><span /><span />
-                  <p>amazon.com / desk organizer</p>
-                  <b><i className="live-dot" />LIVE</b>
-                </div>
-                <div className="real-storefront-media">
-                  <img src="/product/amazon-storefront-real.png" alt={isZh ? "真实 Amazon 买家前台商品搜索页面" : "Real Amazon buyer storefront search page"} width="1265" height="712" loading="eager" decoding="async" />
-                </div>
-                <div className="real-storefront-caption"><span>02</span><div><small>AMAZON.COM</small><strong>{t.browserStory.buyer}</strong><em>{t.browserStory.buyerMeta}</em></div><i>✓</i></div>
+              <div className="web-sidecar-stage">
+                <article className="web-sidecar-page is-seller-page">
+                  <div className="embedded-browser-bar"><span /><span /><span /><p>sellercentral.amazon.com</p><b>LIVE</b></div>
+                  <div className="embedded-page-media"><img src="/product/amazon-seller-central-real.png" alt={isZh ? "雨果 AI 右侧网页边栏中的 Amazon 卖家后台" : "Amazon Seller Central inside the Hugo AI web sidecar"} width="1265" height="712" loading="eager" decoding="async" /></div>
+                  <footer><span>SELLER CENTRAL</span><strong>{t.browserStory.seller}</strong><small>{t.browserStory.sellerMeta}</small></footer>
+                </article>
+                <article className="web-sidecar-page is-storefront-page">
+                  <div className="embedded-browser-bar"><span /><span /><span /><p>amazon.com / desk organizer</p><b>LIVE</b></div>
+                  <div className="embedded-page-media"><img src="/product/amazon-storefront-real.png" alt={isZh ? "雨果 AI 右侧网页边栏中的 Amazon 买家前台" : "Amazon storefront inside the Hugo AI web sidecar"} width="1265" height="712" loading="eager" decoding="async" /></div>
+                  <footer><span>AMAZON.COM</span><strong>{t.browserStory.buyer}</strong><small>{t.browserStory.buyerMeta}</small></footer>
+                </article>
               </div>
-              <div className="real-context-bridge"><span>↔</span><div><small>{t.browserStory.eyebrow}</small><strong>{t.browserStory.sync}</strong></div><i className="live-dot" /></div>
-            </div>
+              <div className="web-sidecar-context"><span>↔</span><div><small>{t.browserStory.eyebrow}</small><strong>{t.browserStory.sync}</strong></div><i className="live-dot" /></div>
+            </aside>
           </ProductFrame>
           <div className="agent-float-card">
             <div className="agent-card-head"><span className="mini-brand">H</span><div><strong>{t.heroAgent}</strong><small>Agent run · 03:42</small></div><i className="agent-pulse" /></div>
