@@ -151,35 +151,51 @@ const content = {
     roadmapEyebrow: "PRODUCT EVOLUTION · 2026—2028+",
     roadmapTitle: "从能干活的 AI 店长，到全球商业 Agent 网络",
     roadmapCopy:
-      "这不是一张功能清单，而是一条清晰的能力曲线：先完成亚马逊经营闭环，再把 Seller Harness 复制到多平台，最终形成能够安全交易、持续学习与全球协作的商业 Agent 基础设施。",
+      "雨果 AI 店长沿着一条清晰的演进路径成长：先成为亚马逊卖家的跨境电商 IDE，再复制到多电商平台，最终成为能够以独立身份协作、交易与持续进化的全球商业 Agent。",
     roadmapOutcome: "阶段成果",
+    roadmapAutonomyEyebrow: "AGENT AUTONOMY · L1—L5",
+    roadmapAutonomyTitle: "AI 店长的自主性，随产品能力逐级提升",
+    roadmapAutonomyCopy: "每一级自主能力都建立在清晰权限、人工控制和结果验证之上。不是一次放开全部权限，而是从辅助判断，逐步走向受控自治。",
+    autonomyLevels: [
+      ["L1", "经营助手", "理解问题 · 分析建议"],
+      ["L2", "执行副驾", "拆解计划 · 审批后执行"],
+      ["L3", "闭环运营", "自动运行 · 结果验证"],
+      ["L4", "经营组织", "多 Agent · 多平台协同"],
+      ["L5", "商业主体", "身份授权 · 交易与进化"],
+    ],
     roadmapStages: [
       {
         year: "2026",
-        state: "CURRENT · 正在构建",
-        phase: "SELLER AGENT OS",
-        title: "让 AI 从“会回答”，走向“能完成经营结果”",
-        copy: "聚焦 Amazon 卖家真实生产环境，打通从经营目标、任务规划、人工审批，到工具执行、结果验证与知识沉淀的每日闭环。",
-        items: ["卖家版 IDE 与 AI 店长 IP", "Seller Graph 与卖家知识库", "可复用 Skill 与人机任务面板", "Seller Harness V1：权限、审批、执行、回读与审计"],
-        outcome: "一个可规划、可审批、可执行、可验证的生产级 AI 店长",
+        state: "CURRENT · 核心产品期",
+        phase: "AI 店长 · 卖家版 CODEX",
+        title: "先成为亚马逊卖家的跨境电商 IDE",
+        copy: "以 AI 店长为统一入口，把 Amazon 前台、卖家后台、广告、ERP、物流和团队任务带入同一个 Seller Codex。多系统围绕经营目标协作，逐步实现运营自动化。",
+        items: ["AI 店长与卖家版 Codex 工作台", "跨境电商 IDE：对话、浏览器、知识与任务一体化", "Amazon 前后台、广告、ERP 与物流多系统协作", "运营自动化与 Seller Harness V1 初版搭建"],
+        autonomy: "L1 → L2",
+        autonomyCopy: "经营助手 → 审批后执行",
+        outcome: "卖家提出目标，AI 能理解上下文、制订计划，并在审批后完成受控执行",
       },
       {
         year: "2027",
-        state: "SCALE · 平台化复制",
-        phase: "COMMERCE AGENT PLATFORM",
-        title: "从单平台经营，走向多 Agent、多平台协同",
-        copy: "建立统一电商对象模型和 Seller Harness V2，把 Amazon 已验证的经营能力复制到更多电商平台，并形成新的空间化协作与资金授权入口。",
-        items: ["统一商品、订单、库存、广告与结算模型", "多 Agent 团队与跨平台 Skill 编排", "3D 办公空间、桌宠与任务状态可视化", "国内 AI 支付授权、插件市场与 MCP 生态"],
-        outcome: "一套可以跨店铺、跨角色、跨平台复用的电商 Agent 平台",
+        state: "SCALE · 生态扩张期",
+        phase: "MULTI-COMMERCE AGENT PLATFORM",
+        title: "从亚马逊，复制到多电商平台",
+        copy: "把单平台验证过的 AI 店长能力抽象为统一经营系统，让 Skill、数据和 Agent 团队跨平台复用；同时引入支付授权与 3D 场景，形成新的经营协作入口。",
+        items: ["AI 店长从单平台走向多电商平台", "可创造、组合、交易的 Skill 经营生态", "AI 支付授权、预算审批与自动对账", "3D 办公场景、桌宠与空间化人机交互"],
+        autonomy: "L3 → L4",
+        autonomyCopy: "经营闭环 → 多 Agent 组织",
+        outcome: "AI 店长能够跨平台运行经营闭环，并组织多个专业 Agent 协同工作",
       },
       {
         year: "2028+",
-        state: "GLOBAL · 全球网络",
-        phase: "GLOBAL AGENT NETWORK",
-        title: "从经营系统，走向全球商业 Agent 网络",
-        copy: "推出海外版 AI 店长，连接全球电商、支付与开发者生态，让 Agent 在清晰的身份、预算和授权边界内协作、交易、学习并持续进化。",
-        items: ["海外 AI 店长与多语言、本地化体系", "全球电商平台与跨市场 Commerce Graph", "授权型 Agent 支付、贡献积分与社区生态", "AI 店长领域模型与全球开发者网络"],
-        outcome: "具备身份、授权、交易、学习与持续进化能力的全球商业 Agent 网络",
+        state: "GLOBAL · 全球网络期",
+        phase: "WEB 4.0 · GLOBAL AGENT NETWORK",
+        title: "AI 店长出海，成为 Web 4.0 商业主体",
+        copy: "面向全球市场推出海外 AI 店长，连接全球电商平台与服务生态。在可验证身份、预算和授权边界内，让 AI 店长逐步具备独立协作、价值交换与持续学习能力。",
+        items: ["海外 AI 店长与全球电商平台网络", "Web 4.0 AI 店长身份、授权与交易体系", "项目代币、社区贡献与 Skill 生态激励", "跨境电商行业模型与全球开发者生态"],
+        autonomy: "L5",
+        autonomyCopy: "受控自治的商业 Agent 主体",
+        outcome: "一个能够在全球商业网络中协作、交易、学习并持续进化的 AI 店长主体",
       },
     ],
     closingEyebrow: "THE OPERATING SYSTEM FOR SELLERS",
@@ -335,35 +351,51 @@ const content = {
     roadmapEyebrow: "PRODUCT EVOLUTION · 2026—2028+",
     roadmapTitle: "From an AI COO that gets work done to a global commerce agent network",
     roadmapCopy:
-      "This is not a feature checklist. It is one capability curve: close the Amazon operating loop, scale Seller Harness across commerce platforms, then build infrastructure for agents to transact, learn and collaborate globally within clear boundaries.",
+      "Hugo AI follows one deliberate evolution: become the cross-border commerce IDE for Amazon sellers, expand into a multi-commerce agent platform, then emerge as a global commercial agent that can collaborate, transact and continuously evolve.",
     roadmapOutcome: "Stage outcome",
+    roadmapAutonomyEyebrow: "AGENT AUTONOMY · L1—L5",
+    roadmapAutonomyTitle: "The AI COO gains autonomy one controlled level at a time",
+    roadmapAutonomyCopy: "Every new level is built on explicit permissions, human control and verified outcomes. Autonomy expands gradually—from decision support to bounded commercial agency.",
+    autonomyLevels: [
+      ["L1", "Operating assistant", "Understand · Recommend"],
+      ["L2", "Execution copilot", "Plan · Execute after approval"],
+      ["L3", "Loop operator", "Run · Verify outcomes"],
+      ["L4", "Agent organization", "Multi-agent · Multi-platform"],
+      ["L5", "Commercial entity", "Identity · Transact · Evolve"],
+    ],
     roadmapStages: [
       {
         year: "2026",
-        state: "CURRENT · IN BUILD",
-        phase: "SELLER AGENT OS",
-        title: "Move AI from answering questions to delivering operating outcomes",
-        copy: "Focus on real Amazon production workflows, connecting goals, planning and human approval with tool execution, read-back verification and daily knowledge compounding.",
-        items: ["Seller IDE and a trusted AI COO identity", "Seller Graph and operating knowledge base", "Reusable Skills and a human × agent task board", "Seller Harness V1: permission, approval, execution, verification and audit"],
-        outcome: "A production AI COO that can plan, request approval, execute and prove the result",
+        state: "CURRENT · CORE PRODUCT",
+        phase: "AI COO · CODEX FOR SELLERS",
+        title: "Become the cross-border commerce IDE for Amazon sellers",
+        copy: "Use the AI COO as one operating entrance for Amazon storefront, Seller Central, ads, ERP, logistics and team tasks. Multiple systems collaborate around a business goal as operations become increasingly automated.",
+        items: ["AI COO and Codex-for-sellers workspace", "Cross-border IDE for chat, browser, knowledge and tasks", "Amazon storefront, backend, ads, ERP and logistics collaboration", "Operations automation and the first Seller Harness V1"],
+        autonomy: "L1 → L2",
+        autonomyCopy: "Operating assistant → approved execution",
+        outcome: "Sellers set a goal; AI understands context, builds the plan and executes within approval boundaries",
       },
       {
         year: "2027",
-        state: "SCALE · PLATFORM",
-        phase: "COMMERCE AGENT PLATFORM",
-        title: "Expand from one marketplace to multi-agent, multi-platform operations",
-        copy: "Create a canonical commerce model and Seller Harness V2, then carry proven Amazon workflows into more platforms with spatial collaboration and bounded payment authorization.",
-        items: ["Canonical product, order, inventory, ads and settlement models", "Multi-agent teams and cross-platform Skill orchestration", "3D office, companion and spatial task visibility", "Domestic agent payments, plugin marketplace and MCP ecosystem"],
-        outcome: "One commerce agent platform reusable across stores, roles and marketplaces",
+        state: "SCALE · ECOSYSTEM",
+        phase: "MULTI-COMMERCE AGENT PLATFORM",
+        title: "Scale from Amazon into multiple commerce platforms",
+        copy: "Abstract the proven single-platform AI COO into one operating system where Skills, data and agent teams can be reused across marketplaces—then add payment authorization and spatial collaboration.",
+        items: ["AI COO expands from one to many commerce platforms", "A composable and tradable Skill operating ecosystem", "Agent payments with budget approval and reconciliation", "3D office, companion and spatial human–AI interaction"],
+        autonomy: "L3 → L4",
+        autonomyCopy: "Operating loops → multi-agent organization",
+        outcome: "The AI COO runs cross-platform loops and coordinates teams of specialist agents",
       },
       {
         year: "2028+",
         state: "GLOBAL · NETWORK",
-        phase: "GLOBAL AGENT NETWORK",
-        title: "Evolve from an operating system into a global commerce agent network",
-        copy: "Launch the international AI COO and connect global commerce, payments and developers so agents can collaborate, transact, learn and improve within explicit identity, budget and authorization boundaries.",
-        items: ["International AI COO with multilingual localization", "Global marketplaces and a cross-market Commerce Graph", "Authorized agent payments, contribution credits and community ecosystem", "Domain AI COO models and a global developer network"],
-        outcome: "A global commerce agent network with identity, authorization, transactions, learning and continuous evolution",
+        phase: "WEB 4.0 · GLOBAL AGENT NETWORK",
+        title: "Take the AI COO global as a Web 4.0 commercial entity",
+        copy: "Launch the international AI COO and connect the world's commerce and service ecosystems. Within verifiable identity, budget and authorization boundaries, the AI COO gains the ability to collaborate, exchange value and continuously learn.",
+        items: ["International AI COO and a global commerce platform network", "Web 4.0 identity, authorization and transaction infrastructure", "Project token, community contribution and Skill incentives", "Cross-border commerce industry models and global developers"],
+        autonomy: "L5",
+        autonomyCopy: "A bounded autonomous commercial agent",
+        outcome: "An AI COO that can collaborate, transact, learn and continuously evolve across global commerce",
       },
     ],
     closingEyebrow: "THE OPERATING SYSTEM FOR SELLERS",
@@ -693,6 +725,7 @@ export function LandingPage({ locale }: { locale: Locale }) {
                   <span><i />{stage.state}</span>
                 </header>
                 <p className="roadmap-phase">{stage.phase}</p>
+                <div className="roadmap-autonomy-badge"><span>{stage.autonomy}</span><strong>{stage.autonomyCopy}</strong></div>
                 <h3>{stage.title}</h3>
                 <p className="roadmap-stage-copy">{stage.copy}</p>
                 <ol>
@@ -705,12 +738,22 @@ export function LandingPage({ locale }: { locale: Locale }) {
               </article>
             ))}
           </div>
-          <div className="roadmap-evolution">
-            <span><i>01</i>{isZh ? "可靠执行" : "Reliable execution"}</span>
-            <b>→</b>
-            <span><i>02</i>{isZh ? "平台化协同" : "Platform coordination"}</span>
-            <b>→</b>
-            <span><i>03</i>{isZh ? "全球交易与进化" : "Global transactions + evolution"}</span>
+          <div className="autonomy-system">
+            <div className="autonomy-heading">
+              <div><p className="eyebrow">{t.roadmapAutonomyEyebrow}</p><h3>{t.roadmapAutonomyTitle}</h3></div>
+              <p>{t.roadmapAutonomyCopy}</p>
+            </div>
+            <div className="autonomy-track" aria-label={isZh ? "AI 店长 L1 到 L5 自主性成长轨道" : "AI COO autonomy progression from L1 to L5"}>
+              {t.autonomyLevels.map(([level, title, copy], index) => (
+                <article key={level} className={`autonomy-level level-${index + 1}`}>
+                  <header><span>{level}</span><i>{index < 2 ? "2026" : index < 4 ? "2027" : "2028+"}</i></header>
+                  <strong>{title}</strong>
+                  <small>{copy}</small>
+                  <b aria-hidden="true">{index < 4 ? "→" : "●"}</b>
+                </article>
+              ))}
+            </div>
+            <div className="autonomy-guardrail"><span>H</span><p><strong>{isZh ? "HUMAN CONTROL PLANE" : "HUMAN CONTROL PLANE"}</strong><small>{isZh ? "权限 · 审批 · 预算 · 验证 · 审计始终贯穿 L1—L5" : "Permission · approval · budget · verification · audit across every level"}</small></p><i className="live-dot" /></div>
           </div>
         </div>
       </section>
