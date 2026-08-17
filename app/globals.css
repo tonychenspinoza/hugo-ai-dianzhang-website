@@ -877,6 +877,206 @@ input:focus-visible {
 
 .cobrowse-flow .is-active i { background: var(--orange); }
 
+.real-cobrowse {
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  pointer-events: none;
+}
+
+.real-surface-badge {
+  position: absolute;
+  z-index: 2;
+  top: 4.5%;
+  left: 2.8%;
+  min-width: 190px;
+  padding: 9px 10px;
+  display: grid;
+  grid-template-columns: 25px 1fr 17px;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(21,26,21,.12);
+  border-radius: 10px;
+  color: #1a1e1a;
+  background: rgba(255,255,255,.94);
+  box-shadow: 0 14px 35px rgba(24,29,23,.14);
+  backdrop-filter: blur(12px);
+}
+
+.real-surface-badge > span,
+.real-storefront-caption > span {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  color: white;
+  background: #ff6a20;
+  font: 800 7px/1 "SFMono-Regular", Consolas, monospace;
+}
+
+.real-surface-badge > div,
+.real-storefront-caption > div {
+  min-width: 0;
+  display: grid;
+  gap: 1px;
+}
+
+.real-surface-badge small,
+.real-storefront-caption small {
+  color: #ea6420;
+  font: 750 5px/1.1 "SFMono-Regular", Consolas, monospace;
+  letter-spacing: .09em;
+}
+
+.real-surface-badge strong,
+.real-storefront-caption strong {
+  font-size: 8px;
+  line-height: 1.15;
+}
+
+.real-surface-badge em,
+.real-storefront-caption em {
+  overflow: hidden;
+  color: #7a8079;
+  font-size: 5px;
+  font-style: normal;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.real-surface-badge > i,
+.real-storefront-caption > i {
+  width: 17px;
+  height: 17px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #0a9b69;
+  background: #e7f7f0;
+  font-size: 7px;
+  font-style: normal;
+}
+
+.real-storefront-window {
+  position: absolute;
+  z-index: 4;
+  top: 15%;
+  right: 2.2%;
+  width: 54%;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.88);
+  border-radius: 11px;
+  color: #171a17;
+  background: white;
+  box-shadow: 0 28px 70px rgba(14,18,14,.36), 0 0 0 1px rgba(17,22,17,.09);
+  transform: rotate(.8deg);
+  transform-origin: right top;
+}
+
+.real-browser-bar {
+  height: 27px;
+  padding: 0 8px;
+  display: grid;
+  grid-template-columns: 6px 6px 6px 1fr auto;
+  align-items: center;
+  gap: 4px;
+  border-bottom: 1px solid rgba(17,22,17,.09);
+  background: #f4f4f1;
+}
+
+.real-browser-bar > span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #d2d5d0;
+}
+
+.real-browser-bar > span:first-child { background: #ff6a20; }
+
+.real-browser-bar p {
+  min-width: 0;
+  margin: 0 0 0 4px;
+  overflow: hidden;
+  color: #757b74;
+  font: 600 5px/1 "SFMono-Regular", Consolas, monospace;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.real-browser-bar b {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #21845e;
+  font: 800 5px/1 "SFMono-Regular", Consolas, monospace;
+  letter-spacing: .06em;
+}
+
+.real-browser-bar .live-dot { width: 5px; height: 5px; }
+
+.real-storefront-media {
+  height: 205px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.real-storefront-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.real-storefront-caption {
+  min-height: 43px;
+  padding: 7px 8px;
+  display: grid;
+  grid-template-columns: 25px 1fr 17px;
+  align-items: center;
+  gap: 7px;
+  border-top: 1px solid rgba(18,23,18,.08);
+  background: rgba(255,255,255,.98);
+}
+
+.real-storefront-caption > span { color: #ff9900; background: #152335; }
+
+.real-context-bridge {
+  position: absolute;
+  z-index: 6;
+  top: 58%;
+  left: 42.2%;
+  min-width: 151px;
+  min-height: 39px;
+  padding: 6px 8px;
+  display: grid;
+  grid-template-columns: 24px 1fr auto;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 999px;
+  color: white;
+  background: rgba(16,19,16,.94);
+  box-shadow: 0 12px 30px rgba(9,12,9,.26);
+  backdrop-filter: blur(12px);
+}
+
+.real-context-bridge > span {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: var(--orange);
+  font-size: 10px;
+}
+
+.real-context-bridge > div { min-width: 0; display: grid; gap: 2px; }
+.real-context-bridge small { color: rgba(255,255,255,.42); font: 700 4.5px/1 "SFMono-Regular", Consolas, monospace; letter-spacing: .06em; }
+.real-context-bridge strong { font-size: 6.5px; white-space: nowrap; }
+.real-context-bridge .live-dot { width: 6px; height: 6px; }
+
 .context-chip {
   position: absolute;
   z-index: 4;
@@ -2643,6 +2843,24 @@ input:focus-visible {
   .hero-product { top: 30px; transform: rotateY(-4deg) rotateX(2deg); }
   .hero-product .frame-bar { height: 30px; }
   .context-chip { top: -16px; right: 2%; transform: scale(.82); transform-origin: right; }
+  .real-surface-badge { top: 4%; left: 2%; min-width: 132px; padding: 5px; grid-template-columns: 18px 1fr 12px; gap: 4px; border-radius: 6px; }
+  .real-surface-badge > span, .real-storefront-caption > span { width: 18px; height: 18px; border-radius: 5px; font-size: 5px; }
+  .real-surface-badge small, .real-storefront-caption small { font-size: 3.5px; }
+  .real-surface-badge strong, .real-storefront-caption strong { font-size: 5.5px; }
+  .real-surface-badge em, .real-storefront-caption em { font-size: 3.5px; }
+  .real-surface-badge > i, .real-storefront-caption > i { width: 12px; height: 12px; font-size: 5px; }
+  .real-storefront-window { top: 16%; right: 1.5%; width: 58%; border-radius: 7px; }
+  .real-browser-bar { height: 18px; padding-inline: 5px; grid-template-columns: 4px 4px 4px 1fr auto; gap: 2px; }
+  .real-browser-bar > span { width: 3px; height: 3px; }
+  .real-browser-bar p, .real-browser-bar b { font-size: 3.5px; }
+  .real-browser-bar .live-dot { width: 3px; height: 3px; }
+  .real-storefront-media { height: 83px; }
+  .real-storefront-caption { min-height: 29px; padding: 4px; grid-template-columns: 18px 1fr 12px; gap: 4px; }
+  .real-context-bridge { top: 57%; left: 33%; min-width: 106px; min-height: 26px; padding: 3px 4px; grid-template-columns: 17px 1fr auto; gap: 4px; }
+  .real-context-bridge > span { width: 17px; height: 17px; font-size: 7px; }
+  .real-context-bridge small { display: none; }
+  .real-context-bridge strong { font-size: 4.5px; }
+  .real-context-bridge .live-dot { width: 4px; height: 4px; }
   .commerce-cobrowse { top: 14.5%; width: 43%; padding: 6px 5px; }
   .cobrowse-head { min-height: 24px; padding-bottom: 4px; }
   .cobrowse-head > div > span, .cobrowse-head > i { display: none; }

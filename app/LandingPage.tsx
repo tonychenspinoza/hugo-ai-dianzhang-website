@@ -29,14 +29,14 @@ const content = {
     heroSteps: ["读取广告与利润事实", "生成可审阅调价方案", "等待你批准后执行"],
     context: "LIVE STORE CONTEXT",
     browserStory: {
-      eyebrow: "CO-BROWSE · 双端已登录",
+      eyebrow: "CO-BROWSE · 真实业务页面",
       title: "卖家后台 + 买家前台",
-      seller: "卖家店铺后台",
-      sellerMeta: "Seller Central · 已登录",
+      seller: "卖家经营后台",
+      sellerMeta: "Hugo AI Workspace · 已连接",
       buyer: "买家前台",
-      buyerMeta: "Amazon.com · 已登录",
+      buyerMeta: "Amazon.com · 实时页面",
       sync: "同一店铺上下文",
-      contextValue: "SELLER CENTRAL ↔ AMAZON.COM",
+      contextValue: "SELLER WORKSPACE ↔ AMAZON.COM",
       flow: ["读取后台事实", "核验前台页面", "审批后执行"],
     },
     platformEyebrow: "ONE COMMAND CENTER",
@@ -178,14 +178,14 @@ const content = {
     heroSteps: ["Read ads and profit facts", "Draft a reviewable bid plan", "Execute after your approval"],
     context: "LIVE STORE CONTEXT",
     browserStory: {
-      eyebrow: "CO-BROWSE · TWO SESSIONS LIVE",
+      eyebrow: "CO-BROWSE · REAL BUSINESS SURFACES",
       title: "Seller backend + storefront",
       seller: "Seller backend",
-      sellerMeta: "Seller Central · signed in",
+      sellerMeta: "Hugo AI Workspace · connected",
       buyer: "Buyer storefront",
-      buyerMeta: "Amazon.com · signed in",
+      buyerMeta: "Amazon.com · live page",
       sync: "One store context",
-      contextValue: "SELLER CENTRAL ↔ AMAZON.COM",
+      contextValue: "SELLER WORKSPACE ↔ AMAZON.COM",
       flow: ["Read backend facts", "Verify storefront", "Execute after approval"],
     },
     platformEyebrow: "ONE COMMAND CENTER",
@@ -402,30 +402,24 @@ export function LandingPage({ locale }: { locale: Locale }) {
           <div className="hero-orbit orbit-two" aria-hidden="true" />
           <div className="context-chip"><span className="live-dot" />{t.context}<strong>{t.browserStory.contextValue}</strong></div>
           <ProductFrame src="/product/browser-workspace.png" alt={isZh ? "雨果AI 店长同时打开卖家后台与买家前台" : "Hugo AI with seller backend and buyer storefront open together"} className="hero-product" eager>
-            <div className="commerce-cobrowse" aria-label={t.browserStory.title}>
-              <div className="cobrowse-head">
-                <div><span>{t.browserStory.eyebrow}</span><strong>{t.browserStory.title}</strong></div>
-                <i><span className="live-dot" />2 LIVE</i>
+            <div className="real-cobrowse" aria-label={t.browserStory.title}>
+              <div className="real-surface-badge">
+                <span>01</span>
+                <div><small>SELLER WORKSPACE</small><strong>{t.browserStory.seller}</strong><em>{t.browserStory.sellerMeta}</em></div>
+                <i>✓</i>
               </div>
-              <div className="surface-card is-seller-surface">
-                <div className="surface-card-bar"><span className="amazon-mark">a</span><div><strong>{t.browserStory.seller}</strong><small>{t.browserStory.sellerMeta}</small></div><i className="surface-lock">✓</i></div>
-                <div className="seller-console">
-                  <div className="seller-console-title"><span>Advertising</span><b>Campaign manager</b></div>
-                  <div className="seller-metrics"><span><small>ACOS</small><strong>27.4%</strong></span><span><small>Sales</small><strong>$8.2K</strong></span><span><small>Orders</small><strong>184</strong></span></div>
-                  <div className="seller-chart"><i /><i /><i /><i /><i /><i /><i /></div>
+              <div className="real-storefront-window">
+                <div className="real-browser-bar">
+                  <span /><span /><span />
+                  <p>amazon.com / desk organizer</p>
+                  <b><i className="live-dot" />LIVE</b>
                 </div>
-              </div>
-              <div className="surface-sync"><span>↕</span><strong>{t.browserStory.sync}</strong><i className="live-dot" /></div>
-              <div className="surface-card is-storefront-surface">
-                <div className="surface-card-bar"><span className="amazon-mark is-dark">a</span><div><strong>{t.browserStory.buyer}</strong><small>{t.browserStory.buyerMeta}</small></div><i className="surface-lock">✓</i></div>
-                <div className="storefront-page">
-                  <div className="storefront-product"><span>H</span><i /><i /></div>
-                  <div className="storefront-copy"><small>HUGO HOME</small><strong>Ergonomic workspace essential</strong><span>★★★★★ <b>4.8</b></span><em>$39.90</em><span className="storefront-cta">Add to Cart</span></div>
+                <div className="real-storefront-media">
+                  <img src="/product/amazon-storefront-real.png" alt={isZh ? "真实 Amazon 买家前台商品搜索页面" : "Real Amazon buyer storefront search page"} width="1265" height="712" loading="eager" decoding="async" />
                 </div>
+                <div className="real-storefront-caption"><span>02</span><div><small>AMAZON.COM</small><strong>{t.browserStory.buyer}</strong><em>{t.browserStory.buyerMeta}</em></div><i>✓</i></div>
               </div>
-              <div className="cobrowse-flow">
-                {t.browserStory.flow.map((item, index) => <span key={item} className={index === 1 ? "is-active" : ""}><i>{index + 1}</i>{item}</span>)}
-              </div>
+              <div className="real-context-bridge"><span>↔</span><div><small>{t.browserStory.eyebrow}</small><strong>{t.browserStory.sync}</strong></div><i className="live-dot" /></div>
             </div>
           </ProductFrame>
           <div className="agent-float-card">
