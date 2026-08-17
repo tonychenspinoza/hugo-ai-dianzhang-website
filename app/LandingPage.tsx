@@ -486,13 +486,21 @@ function FullAppSidecar({ kind, isZh, children }: { kind: string; isZh: boolean;
 }
 
 function PlatformStageVisual({ kind, isZh }: { kind: string; isZh: boolean }) {
-  if (kind === "buyer" || kind === "seller" || kind === "sheet") {
-    const image = kind === "buyer" ? "/product/hero-storefront-latest.png" : kind === "seller" ? "/product/hero-seller-latest.png" : "/product/skill-operating-analysis-latest.png";
+  const platformScreens: Record<string, { src: string; zh: string; en: string }> = {
+    buyer: { src: "/product/platform-buyer-latest.png", zh: "雨果 AI 店长右侧打开 Amazon 买家前台", en: "Amazon storefront open inside Hugo AI" },
+    seller: { src: "/product/platform-seller-latest.png", zh: "雨果 AI 店长右侧打开 Amazon 卖家后台", en: "Amazon seller site open inside Hugo AI" },
+    erp: { src: "/product/platform-erp-latest.png", zh: "雨果 AI 店长右侧打开领星 ERP 经营后台", en: "Lingxing ERP operating dashboard open inside Hugo AI" },
+    logistics: { src: "/product/platform-logistics-latest.png", zh: "雨果 AI 店长右侧打开九方通逊跨境物流", en: "Cross-border logistics service open inside Hugo AI" },
+    sheet: { src: "/product/platform-sheet-latest.png", zh: "雨果 AI 店长右侧打开选品经营表格", en: "Product research sheet open inside Hugo AI" },
+  };
+  const platformScreen = platformScreens[kind];
+
+  if (platformScreen) {
     return (
       <img
         className="platform-real-screen"
-        src={image}
-        alt={kind === "buyer" ? (isZh ? "雨果 AI 店长右侧打开 Amazon 买家前台" : "Amazon storefront open inside Hugo AI") : kind === "seller" ? (isZh ? "雨果 AI 店长右侧打开 Amazon 卖家后台" : "Seller Central open inside Hugo AI") : (isZh ? "雨果 AI 店长右侧打开经营报告与表格" : "Operating report and sheet open inside Hugo AI")}
+        src={platformScreen.src}
+        alt={isZh ? platformScreen.zh : platformScreen.en}
         width="1822"
         height="979"
         loading="lazy"
