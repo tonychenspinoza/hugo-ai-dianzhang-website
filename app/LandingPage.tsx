@@ -40,6 +40,10 @@ const content = {
       contextValue: "SELLER CENTRAL ↔ AMAZON.COM",
       flow: ["读取后台事实", "核验前台页面", "审批后执行"],
     },
+    heroSlides: [
+      ["买家前台", "AI 店长右侧直接打开 Amazon.com，核验商品、价格与前台展示", "AMAZON.COM · LIVE"],
+      ["卖家后台", "同一任务中打开 Seller Central，读取经营事实并完成受控操作", "SELLER CENTRAL · LIVE"],
+    ],
     platformEyebrow: "ONE COMMAND CENTER",
     platformTitle: "告别工具跳转。一个平台，接管全部经营上下文。",
     platformCopy:
@@ -82,9 +86,9 @@ const content = {
       skills: {
         index: "02",
         kicker: "Seller Skills",
-        title: "把优秀运营方法，变成团队可复用的 Skill",
-        copy: "新品上架、广告优化、自动发货、选品研究……每个 Skill 都有依赖、步骤、审批与完成标准。",
-        pills: ["新品上架", "广告优化", "自动发货", "+ 自建 Skill"],
+        title: "把经营方法，变成每天真正运行的 Skill",
+        copy: "每日经营检查、新品上架 30 天计划、广告优化……AI 不只保存方法，而是按步骤调用数据、生成报告、请求审批并验证结果。",
+        pills: ["每日经营检查", "新品上架 30 天", "广告优化", "+ 自建 Skill"],
       },
       knowledge: {
         index: "03",
@@ -240,6 +244,10 @@ const content = {
       contextValue: "SELLER CENTRAL ↔ AMAZON.COM",
       flow: ["Read backend facts", "Verify storefront", "Execute after approval"],
     },
+    heroSlides: [
+      ["Buyer storefront", "Open Amazon.com beside the AI COO to verify product, price and customer-facing state", "AMAZON.COM · LIVE"],
+      ["Seller backend", "Open Seller Central in the same task to read operating facts and take controlled action", "SELLER CENTRAL · LIVE"],
+    ],
     platformEyebrow: "ONE COMMAND CENTER",
     platformTitle: "Stop switching tools. Run every operation from one place.",
     platformCopy:
@@ -282,9 +290,9 @@ const content = {
       skills: {
         index: "02",
         kicker: "SELLER SKILLS",
-        title: "Turn your best operating playbooks into reusable Skills",
-        copy: "Launches, ad optimization, FBA shipping and product research—each Skill has dependencies, steps, approvals and a definition of done.",
-        pills: ["Product launch", "Ad optimization", "FBA shipping", "+ Build a Skill"],
+        title: "Turn operating methods into Skills that actually run every day",
+        copy: "Daily operating checks, 30-day launch plans and ad optimization do more than store knowledge—AI reads data, produces reports, requests approval and verifies each outcome.",
+        pills: ["Daily operating check", "30-day launch", "Ad optimization", "+ Build a Skill"],
       },
       knowledge: {
         index: "03",
@@ -440,13 +448,64 @@ function ProductFrame({ src, alt, className = "", eager = false, children }: { s
   );
 }
 
-function MiniToolScreen({ kind }: { kind: string }) {
-  if (kind === "buyer") return <div className="tool-screen is-buyer"><div className="mini-product-art"><span>H</span></div><div><i>★★★★★</i><b>$39.90</b><em>ADD TO CART</em></div></div>;
-  if (kind === "seller") return <div className="tool-screen is-seller"><span><small>Today&apos;s orders</small><b>184</b></span><span><small>Revenue</small><b>$8.2K</b></span><div><i /><i /><i /><i /><i /></div></div>;
-  if (kind === "ads") return <div className="tool-screen is-ads"><span><small>ACOS</small><b>27.4%</b></span><div><i /><i /><i /><i /><i /><i /></div><em>−3.8% this week</em></div>;
-  if (kind === "erp") return <div className="tool-screen is-erp"><header><span>SKU</span><span>Stock</span><span>Margin</span></header>{["H-102", "H-208", "H-306"].map((sku, index) => <div key={sku}><b>{sku}</b><span>{[326, 84, 219][index]}</span><em>{[31, 24, 38][index]}%</em></div>)}</div>;
-  if (kind === "logistics") return <div className="tool-screen is-logistics"><div><i className="is-done" /><span>Factory</span><i className="is-done" /><span>In transit</span><i /><span>FBA</span></div><small>ONT8 · ETA 4 days</small></div>;
-  return <div className="tool-screen is-sheet">{Array.from({ length: 24 }, (_, index) => <i key={index} className={index === 8 || index === 15 ? "is-hot" : ""} />)}</div>;
+function PlatformStageVisual({ kind, isZh }: { kind: string; isZh: boolean }) {
+  if (kind === "buyer" || kind === "seller") {
+    return (
+      <img
+        className="platform-real-screen"
+        src={kind === "buyer" ? "/product/hero-storefront-latest.png" : "/product/hero-seller-latest.png"}
+        alt={kind === "buyer" ? (isZh ? "雨果 AI 店长右侧打开 Amazon 买家前台" : "Amazon storefront open inside Hugo AI") : (isZh ? "雨果 AI 店长右侧打开 Amazon 卖家后台" : "Seller Central open inside Hugo AI")}
+        width="1822"
+        height="979"
+        loading="lazy"
+        decoding="async"
+      />
+    );
+  }
+
+  if (kind === "ads") {
+    return (
+      <div className="suite-screen suite-ads">
+        <header><div><small>AMAZON ADS</small><strong>{isZh ? "广告经营驾驶舱" : "Advertising cockpit"}</strong></div><span><i className="live-dot" />SYNCED · 2 MIN AGO</span></header>
+        <div className="suite-metrics">
+          {[["ACOS", "22.8%", "−3.4%"], [isZh ? "广告销售额" : "Ad sales", "$38,420", "+12.6%"], [isZh ? "广告利润" : "Ad profit", "$9,860", "+18.2%"], [isZh ? "待审批" : "Approvals", "3", isZh ? "需要卖家确认" : "Seller review"]].map(([label, value, delta], index) => <span key={label} className={index === 0 ? "is-accent" : ""}><small>{label}</small><strong>{value}</strong><em>{delta}</em></span>)}
+        </div>
+        <div className="suite-body">
+          <section className="suite-chart-panel"><header><strong>{isZh ? "ACOS 与利润趋势" : "ACOS and profit trend"}</strong><small>LAST 14 DAYS</small></header><div className="large-bar-chart">{[42,56,48,68,61,73,58,82,66,78,88,72,92,84].map((height, index) => <i key={index} style={{ height: `${height}%` }} className={index > 10 ? "is-hot" : ""} />)}</div><div className="chart-legend"><span><i />ACOS</span><span><i />{isZh ? "利润" : "PROFIT"}</span></div></section>
+          <section className="suite-action-panel"><header><span className="mini-brand">H</span><div><small>AI OPPORTUNITY</small><strong>{isZh ? "3 个广告动作等待审阅" : "3 ad actions ready for review"}</strong></div></header>{[[isZh ? "降低高耗低转化关键词竞价" : "Lower bids on costly low-CVR terms", "$620"], [isZh ? "把预算移向高利润活动" : "Shift budget to high-margin campaigns", "$1.2K"], [isZh ? "保护自然排名核心词" : "Protect organic rank terms", "8 ASIN"]].map(([title, impact], index) => <div key={title}><span>0{index + 1}</span><strong>{title}</strong><em>{impact}</em></div>)}</section>
+        </div>
+      </div>
+    );
+  }
+
+  if (kind === "erp") {
+    return (
+      <div className="suite-screen suite-erp">
+        <header><div><small>LINGXING ERP</small><strong>{isZh ? "利润 · 采购 · 补货" : "Margin · purchasing · replenishment"}</strong></div><span><i className="live-dot" />LIVE LEDGER</span></header>
+        <div className="suite-metrics">{[[isZh ? "今日销售额" : "Revenue", "$12,840", "+8.4%"], [isZh ? "净利润" : "Net profit", "$3,260", "25.4%"], [isZh ? "库存金额" : "Inventory value", "$84,600", "1,248 units"], [isZh ? "补货建议" : "Replenishment", "6 SKU", isZh ? "2 项紧急" : "2 urgent"]].map(([label, value, delta], index) => <span key={label} className={index === 3 ? "is-accent" : ""}><small>{label}</small><strong>{value}</strong><em>{delta}</em></span>)}</div>
+        <div className="erp-table"><header><span>SKU / ASIN</span><span>{isZh ? "可售" : "Stock"}</span><span>{isZh ? "库存天数" : "Days"}</span><span>{isZh ? "毛利" : "Margin"}</span><span>{isZh ? "AI 建议" : "AI action"}</span></header>{[["HUGO-102 · B0C6…", "326", "34", "31%", isZh ? "保持" : "Hold"], ["HUGO-208 · B0D2…", "84", "9", "24%", isZh ? "立即补货" : "Replenish"], ["HUGO-306 · B09K…", "219", "21", "38%", isZh ? "增加广告" : "Scale ads"], ["HUGO-418 · B0BB…", "42", "6", "19%", isZh ? "利润预警" : "Margin alert"]].map((row, index) => <div key={row[0]} className={index === 1 || index === 3 ? "is-alert" : ""}>{row.map((cell, cellIndex) => <span key={cellIndex}>{cell}</span>)}</div>)}</div>
+      </div>
+    );
+  }
+
+  if (kind === "logistics") {
+    return (
+      <div className="suite-screen suite-logistics">
+        <header><div><small>GLOBAL LOGISTICS</small><strong>{isZh ? "跨境履约控制塔" : "Cross-border fulfillment tower"}</strong></div><span><i className="live-dot" />4 SHIPMENTS LIVE</span></header>
+        <div className="logistics-route"><div className="route-line" />{[["01", isZh ? "工厂出库" : "Factory", "SHENZHEN"], ["02", isZh ? "装船离港" : "Departed", "YANTIAN"], ["03", isZh ? "海上运输" : "In transit", "PACIFIC"], ["04", isZh ? "到港清关" : "Customs", "LOS ANGELES"], ["05", isZh ? "FBA 入仓" : "FBA inbound", "ONT8"]].map(([num, title, meta], index) => <span key={num} className={index < 3 ? "is-done" : index === 3 ? "is-current" : ""}><i>{index < 3 ? "✓" : num}</i><strong>{title}</strong><small>{meta}</small></span>)}</div>
+        <div className="shipment-list"><header><span>{isZh ? "运输批次" : "Shipment"}</span><span>{isZh ? "状态" : "Status"}</span><span>ETA</span><span>{isZh ? "风险" : "Risk"}</span></header>{[["FBA-0901 · 1,200 units", isZh ? "海上运输" : "In transit", "4 days", isZh ? "正常" : "Normal"], ["FBA-0904 · 860 units", isZh ? "等待清关" : "Customs", "2 days", isZh ? "文件待核" : "Docs review"], ["FBA-0912 · 420 units", isZh ? "工厂备货" : "Factory", "12 days", isZh ? "可能延误" : "Delay risk"]].map((row, index) => <div key={row[0]} className={index > 0 ? "is-alert" : ""}>{row.map((cell) => <span key={cell}>{cell}</span>)}</div>)}</div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="suite-screen suite-sheet">
+      <header><div><small>LOCAL WORKSPACE</small><strong>{isZh ? "经营表格 · 本机协作" : "Operating sheets · local workspace"}</strong></div><span><i className="live-dot" />AUTO-SAVED</span></header>
+      <div className="sheet-formula"><span>fx</span><code>=AI_SELLER(&quot;profit_risk&quot;, A2:H28)</code><b>{isZh ? "已连接店铺事实" : "Store facts connected"}</b></div>
+      <div className="large-sheet-grid"><header>{["SKU", "Sessions", "CVR", "Sales", "Ad spend", "ACOS", "Margin", "AI status"].map((item) => <span key={item}>{item}</span>)}</header>{[["H-102", "3,842", "14.2%", "$8,240", "$1,420", "17.2%", "31%", "HEALTHY"], ["H-208", "2,106", "8.1%", "$3,620", "$1,184", "32.7%", "24%", "REVIEW"], ["H-306", "4,762", "16.8%", "$12,980", "$2,440", "18.8%", "38%", "SCALE"], ["H-418", "1,288", "6.4%", "$1,420", "$820", "57.7%", "19%", "RISK"]].map((row, index) => <div key={row[0]} className={index === 1 || index === 3 ? "is-alert" : ""}>{row.map((cell) => <span key={cell}>{cell}</span>)}</div>)}</div>
+      <div className="sheet-ai-note"><span className="mini-brand">H</span><p><strong>{isZh ? "AI 已标记 2 个需要处理的利润异常" : "AI found 2 margin anomalies that need action"}</strong><small>{isZh ? "生成任务后，将继续跟踪修改是否真正改善利润" : "Create tasks and keep verifying whether margin improves"}</small></p><b>{isZh ? "生成任务 →" : "Create tasks →"}</b></div>
+    </div>
+  );
 }
 
 function FeatureHeading({ data }: { data: { index: string; kicker: string; title: string; copy: string } }) {
@@ -503,30 +562,27 @@ export function LandingPage({ locale }: { locale: Locale }) {
           <div className="hero-orbit orbit-one" aria-hidden="true" />
           <div className="hero-orbit orbit-two" aria-hidden="true" />
           <div className="context-chip"><span className="live-dot" />{t.context}<strong>{t.browserStory.contextValue}</strong></div>
-          <ProductFrame src="/product/browser-workspace.png" alt={isZh ? "雨果AI 店长同时打开卖家后台与买家前台" : "Hugo AI with seller backend and buyer storefront open together"} className="hero-product" eager>
-            <aside className="workspace-web-sidecar" aria-label={t.browserStory.title}>
-              <input className="web-sidecar-toggle is-seller-toggle" type="radio" name={`hero-sidecar-${locale}`} id={`hero-seller-${locale}`} defaultChecked />
-              <input className="web-sidecar-toggle is-storefront-toggle" type="radio" name={`hero-sidecar-${locale}`} id={`hero-storefront-${locale}`} />
-              <header className="web-sidecar-head"><div><small>HUGO WEB SIDECAR</small><strong>{isZh ? "网页边栏" : "Web sidecar"}</strong></div><b><i className="live-dot" />2 LIVE</b></header>
-              <div className="web-sidecar-tabs">
-                <label htmlFor={`hero-seller-${locale}`}><span>01</span><div><strong>{isZh ? "卖家后台" : "Seller Central"}</strong><small>sellercentral.amazon.com</small></div></label>
-                <label htmlFor={`hero-storefront-${locale}`}><span>02</span><div><strong>{isZh ? "买家前台" : "Storefront"}</strong><small>amazon.com</small></div></label>
+          <div className="hero-live-carousel" aria-label={t.browserStory.title}>
+            <input className="hero-live-radio hero-live-storefront" type="radio" name={`hero-live-${locale}`} id={`hero-live-storefront-${locale}`} defaultChecked />
+            <input className="hero-live-radio hero-live-seller" type="radio" name={`hero-live-${locale}`} id={`hero-live-seller-${locale}`} />
+            <div className="hero-live-window">
+              <div className="hero-live-bar"><span className="frame-dot is-orange" /><span className="frame-dot" /><span className="frame-dot" /><p>app.hugo.ai / seller-workspace</p><b><i className="live-dot" />CURRENT UI</b></div>
+              <div className="hero-live-tabs" role="tablist" aria-label={isZh ? "切换业务页面" : "Switch business surface"}>
+                <label htmlFor={`hero-live-storefront-${locale}`}><span>01</span><div><strong>{t.heroSlides[0][0]}</strong><small>amazon.com</small></div><i>→</i></label>
+                <label htmlFor={`hero-live-seller-${locale}`}><span>02</span><div><strong>{t.heroSlides[1][0]}</strong><small>sellercentral.amazon.com</small></div><i>→</i></label>
+                <em>{isZh ? "点击切换 · 左右滑动效果" : "CLICK TO SLIDE"}</em>
               </div>
-              <div className="web-sidecar-stage">
-                <article className="web-sidecar-page is-seller-page">
-                  <div className="embedded-browser-bar"><span /><span /><span /><p>sellercentral.amazon.com</p><b>LIVE</b></div>
-                  <div className="embedded-page-media"><img src="/product/amazon-seller-central-real.png" alt={isZh ? "雨果 AI 右侧网页边栏中的 Amazon 卖家后台" : "Amazon Seller Central inside the Hugo AI web sidecar"} width="1265" height="712" loading="eager" decoding="async" /></div>
-                  <footer><span>SELLER CENTRAL</span><strong>{t.browserStory.seller}</strong><small>{t.browserStory.sellerMeta}</small></footer>
-                </article>
-                <article className="web-sidecar-page is-storefront-page">
-                  <div className="embedded-browser-bar"><span /><span /><span /><p>amazon.com / desk organizer</p><b>LIVE</b></div>
-                  <div className="embedded-page-media"><img src="/product/amazon-storefront-real.png" alt={isZh ? "雨果 AI 右侧网页边栏中的 Amazon 买家前台" : "Amazon storefront inside the Hugo AI web sidecar"} width="1265" height="712" loading="eager" decoding="async" /></div>
-                  <footer><span>AMAZON.COM</span><strong>{t.browserStory.buyer}</strong><small>{t.browserStory.buyerMeta}</small></footer>
-                </article>
+              <div className="hero-live-viewport">
+                <div className="hero-live-track">
+                  {["storefront", "seller"].map((kind, index) => <article key={kind} className={`hero-live-slide is-${kind}`}>
+                    <img src={index === 0 ? "/product/hero-storefront-latest.png" : "/product/hero-seller-latest.png"} alt={t.heroSlides[index][0]} width="1822" height="979" loading="eager" fetchPriority={index === 0 ? "high" : "auto"} decoding="async" />
+                    <div className="hero-slide-caption"><span><i className="live-dot" />{t.heroSlides[index][2]}</span><strong>{t.heroSlides[index][0]}</strong><small>{t.heroSlides[index][1]}</small></div>
+                  </article>)}
+                </div>
               </div>
-              <div className="web-sidecar-context"><span>↔</span><div><small>{t.browserStory.eyebrow}</small><strong>{t.browserStory.sync}</strong></div><i className="live-dot" /></div>
-            </aside>
-          </ProductFrame>
+              <div className="hero-carousel-footer"><span>SELLER CODEX</span><strong>{isZh ? "同一任务 · 两个真实业务页面 · 上下文持续同步" : "One task · two real business surfaces · context stays synced"}</strong><i>01 / 02</i></div>
+            </div>
+          </div>
           <div className="agent-float-card">
             <div className="agent-card-head"><span className="mini-brand">H</span><div><strong>{t.heroAgent}</strong><small>Agent run · 03:42</small></div><i className="agent-pulse" /></div>
             <p>“{t.heroPrompt}”</p>
@@ -552,24 +608,21 @@ export function LandingPage({ locale }: { locale: Locale }) {
         </div>
         <div className="seller-sidecar-showcase">
           <div className="sidecar-window-bar"><span /><span /><span /><p>app.hugo.ai / seller-workspace</p><b><i className="live-dot" />6 LIVE SESSIONS</b></div>
-          <div className="sidecar-workspace">
-            <div className="sidecar-rail"><Brand compact />{["⌂", "◎", "✓", "⌘", "⊞"].map((item, index) => <span key={item} className={index === 1 ? "is-active" : ""}>{item}</span>)}</div>
-            <div className="sidecar-conversation">
-              <div className="switch-label"><span>01</span>{t.oldWay}</div>
-              <div className="conversation-goal"><small>SELLER GOAL</small><strong>{isZh ? "检查新品利润、广告与前台价格，给出今天的经营动作" : "Check launch margin, ads and storefront price, then propose today's actions"}</strong></div>
-              <div className="conversation-response"><span className="mini-brand">H</span><div><small>HUGO AI</small><p>{isZh ? "我会在右侧依次读取 6 个已登录系统，并把事实放进同一个任务上下文。" : "I will read six signed-in systems in the right sidecar and place every fact into one task context."}</p></div></div>
-              <div className="sidecar-result-flow">{t.newFlow.map((item, index) => <span key={item} className={index === 1 ? "is-active" : ""}><i>{index + 1}</i>{item}</span>)}</div>
+          <div className="platform-showcase-v3">
+            {t.platformApps.map(([name], index) => <input key={name} className={`platform-radio platform-radio-${index + 1}`} type="radio" name={`platform-${locale}`} id={`platform-${locale}-${index + 1}`} defaultChecked={index === 0} />)}
+            <div className="platform-tablist" role="tablist" aria-label={isZh ? "六个经营业务页面" : "Six operating business surfaces"}>
+              {t.platformApps.map(([name, meta, kind], index) => <label key={name} htmlFor={`platform-${locale}-${index + 1}`}><i className={`is-${kind}`}>{name.charAt(0)}</i><span><strong>{name}</strong><small>{meta}</small></span><b>0{index + 1}</b></label>)}
             </div>
-            <aside className="seller-tool-sidecar">
-              <header><div><span>02 · {t.newWay}</span><strong>{isZh ? "经营浏览器侧栏" : "Operations browser sidecar"}</strong></div><b><i className="live-dot" />SYNCED</b></header>
-              <div className="sidecar-app-tabs">{t.platformApps.map(([name, , kind], index) => <span key={name} className={index === 1 ? "is-active" : ""}><i className={`is-${kind}`}>{name.charAt(0)}</i>{name}</span>)}</div>
-              <div className="sidecar-app-gallery">
-                {t.platformApps.map(([name, meta, kind]) => <article key={name} className={`mini-tool-window is-${kind}`}>
-                  <header><i>{name.charAt(0)}</i><div><strong>{name}</strong><small>{meta}</small></div><b>LIVE</b></header>
-                  <MiniToolScreen kind={kind} />
+            <div className="platform-stage-viewport">
+              <div className="platform-slide-track">
+                {t.platformApps.map(([name, meta, kind], index) => <article key={name} className={`platform-slide platform-slide-${index + 1} is-${kind}`}>
+                  <header><div><span>0{index + 1} · {t.newWay}</span><strong>{name}</strong><small>{meta}</small></div><b><i className="live-dot" />LIVE CONTEXT</b></header>
+                  <div className="platform-slide-media"><PlatformStageVisual kind={kind} isZh={isZh} /></div>
+                  <footer><div><span className="mini-brand">H</span><p><strong>{isZh ? "AI 店长已接管当前页面上下文" : "AI COO now holds this page context"}</strong><small>{isZh ? "信息进入同一经营任务，不需要复制、粘贴或切换窗口" : "Facts enter the same operating task—no copy, paste or window switching"}</small></p></div><ol>{t.newFlow.map((item, flowIndex) => <li key={item} className={flowIndex === Math.min(index, 4) ? "is-active" : ""}><i>{flowIndex + 1}</i>{item}</li>)}</ol></footer>
                 </article>)}
               </div>
-            </aside>
+            </div>
+            <div className="platform-gallery-hint"><span>←</span><strong>{isZh ? "选择上方业务页面，查看 AI 店长如何在六个系统间保持同一上下文" : "Choose a surface above to see one continuous context across all six systems"}</strong><span>→</span></div>
           </div>
           <div className="sidecar-caption"><span className="live-dot" /><strong>{isZh ? "同一个 Codex，上下文不丢失" : "One Codex. No context lost."}</strong><p>{isZh ? "前台、后台、ERP 与服务商都在任务右侧协同打开" : "Storefront, backend, ERP and providers stay open beside the task"}</p></div>
         </div>
@@ -602,9 +655,14 @@ export function LandingPage({ locale }: { locale: Locale }) {
           <div className="feature-pair">
             <article className="feature-block feature-skills" id="feature-2">
               <FeatureHeading data={t.features.skills} />
-              <div className="feature-visual image-card is-light">
-                <img src="/product/skills.png" alt={t.features.skills.title} width="1440" height="900" loading="lazy" decoding="async" />
-                <div className="skill-pills">{t.features.skills.pills.map((item, index) => <span key={item} className={index === 3 ? "is-create" : ""}>{item}</span>)}</div>
+              <div className="feature-visual skill-method-visual">
+                <div className="skill-method-toolbar"><span><i className="live-dot" />HUGO SELLER SKILLS</span><strong>{isZh ? "经营方法正在运行" : "PLAYBOOKS RUNNING"}</strong></div>
+                <div className="skill-method-tabs">{t.features.skills.pills.map((item, index) => <span key={item} className={index === 0 ? "is-active" : index === 3 ? "is-create" : ""}><i>{index === 3 ? "+" : `0${index + 1}`}</i>{item}</span>)}</div>
+                <div className="skill-method-screen"><img src="/product/skill-operating-analysis-latest.png" alt={t.features.skills.title} width="1822" height="979" loading="lazy" decoding="async" /><div className="skill-run-status"><span className="mini-brand">H</span><p><strong>{isZh ? "每日经营检查已完成" : "Daily operating check complete"}</strong><small>{isZh ? "7 项检查 · 2 条经营建议 · 报告已生成" : "7 checks · 2 recommendations · report created"}</small></p><b>VERIFIED</b></div></div>
+                <div className="skill-method-proof">
+                  <article><span>01</span><div><strong>{isZh ? "每日经营检查" : "Daily operating check"}</strong><small>{isZh ? "账户、订单、Listing、广告、库存与利润" : "Account, orders, listings, ads, stock and margin"}</small></div><b>{isZh ? "每天 09:00" : "DAILY 09:00"}</b></article>
+                  <article><span>02</span><div><strong>{isZh ? "新品上架 30 天计划" : "30-day launch plan"}</strong><small>{isZh ? "从准备、发布到可售验证与持续巡检" : "Prepare, publish, verify and continuously inspect"}</small></div><b>{isZh ? "19 个动作" : "19 ACTIONS"}</b></article>
+                </div>
               </div>
             </article>
 
