@@ -152,14 +152,24 @@ const content = {
       ["MCP", "让开放工具成为 AI 的受控能力"],
       ["Harness", "守住审批、权限、执行与验证边界"],
     ],
-    roadmapEyebrow: "PRODUCT EVOLUTION · 2026—2028+",
-    roadmapTitle: "从能干活的 AI 店长，到全球商业 Agent 网络",
+    roadmapEyebrow: "PRODUCT EVOLUTION · INTENT TO REVENUE · 2026—2028+",
+    roadmapTitle: "从商品意图，到全球销售闭环",
     roadmapCopy:
-      "雨果 AI 店长沿着一条清晰的演进路径成长：先成为亚马逊卖家的跨境电商 IDE，再复制到多电商平台，最终成为能够以独立身份协作、交易与持续进化的全球商业 Agent。",
+      "雨果 AI 店长不是再增加一个工具，而是把卖家的商品与经营意图，编译为市场验证、供应协同、上架增长、交易履约和结果学习。让平台、ERP、广告、物流、支付与服务商从分散的中间环节，变成可调用、可比较、可验证的能力网络。",
+    roadmapLoopEyebrow: "COMMERCE ORCHESTRATOR · ONE CONTINUOUS LOOP",
+    roadmapLoopTitle: "一句意图，贯穿整条销售链路",
+    roadmapLoopCopy: "AI 店长统一理解目标、分配任务、选择服务、控制预算并验证结果。每次销售结果都会回流知识库，成为下一轮经营决策的起点。",
+    roadmapLoop: [
+      ["01", "商品 / 经营意图", "卖什么 · 卖给谁 · 达成什么目标"],
+      ["02", "市场与商品验证", "需求 · 竞品 · 利润 · 合规 · 供应"],
+      ["03", "上架与增长", "Listing · 价格 · 广告 · 内容 · 转化"],
+      ["04", "交易与履约", "订单 · 支付 · 库存 · 物流 · 售后"],
+      ["05", "复盘与再学习", "验证结果 · 沉淀知识 · 持续优化"],
+    ],
     roadmapOutcome: "阶段成果",
     roadmapAutonomyEyebrow: "AGENT AUTONOMY · L1—L5",
-    roadmapAutonomyTitle: "AI 店长的自主性，随产品能力逐级提升",
-    roadmapAutonomyCopy: "每一级自主能力都建立在清晰权限、人工控制和结果验证之上。不是一次放开全部权限，而是从辅助判断，逐步走向受控自治。",
+    roadmapAutonomyTitle: "自主性逐级提升，销售闭环逐步交给 AI",
+    roadmapAutonomyCopy: "L1—L5 不是一次放开全部权限，而是在身份、预算、审批和结果验证的边界内，让 AI 店长从辅助判断逐步成长为受控自治的商业主体。",
     autonomyLevels: [
       ["L1", "经营助手", "理解问题 · 分析建议"],
       ["L2", "执行副驾", "拆解计划 · 审批后执行"],
@@ -171,35 +181,35 @@ const content = {
       {
         year: "2026",
         state: "CURRENT · 核心产品期",
-        phase: "AI 店长 · 卖家版 CODEX",
-        title: "先成为亚马逊卖家的跨境电商 IDE",
-        copy: "以 AI 店长为统一入口，把 Amazon 前台、卖家后台、广告、ERP、物流和团队任务带入同一个 Seller Codex。多系统围绕经营目标协作，逐步实现运营自动化。",
-        items: ["AI 店长与卖家版 Codex 工作台", "跨境电商 IDE：对话、浏览器、知识与任务一体化", "Amazon 前后台、广告、ERP 与物流多系统协作", "运营自动化与 Seller Harness V1 初版搭建"],
+        phase: "AI 店长 · 卖家版 CODEX · SELLER IDE",
+        title: "把经营意图，编译成可执行任务",
+        copy: "以 Amazon 为第一个生产场景，把前台、卖家后台、广告、ERP、物流、知识与团队任务装进同一个 Seller Codex。卖家只提出目标，AI 负责理解上下文、规划路径和受控执行。",
+        items: ["AI 店长与卖家版 Codex 工作台", "跨境电商 IDE：对话、浏览器、知识、Skill 与任务一体化", "Amazon 前后台、广告、ERP 与物流多系统协作", "从经营目标到每日自动运行的任务闭环", "Seller Harness V1：权限、审批、执行与验证"],
         autonomy: "L1 → L2",
         autonomyCopy: "经营助手 → 审批后执行",
-        outcome: "卖家提出目标，AI 能理解上下文、制订计划，并在审批后完成受控执行",
+        outcome: "从一句经营目标，走到可审批、可执行、可验证的 Amazon 经营闭环",
       },
       {
         year: "2027",
-        state: "SCALE · 生态扩张期",
-        phase: "MULTI-COMMERCE AGENT PLATFORM",
-        title: "从亚马逊，复制到多电商平台",
-        copy: "把单平台验证过的 AI 店长能力抽象为统一经营系统，让 Skill、数据和 Agent 团队跨平台复用；同时引入支付授权与 3D 场景，形成新的经营协作入口。",
-        items: ["AI 店长从单平台走向多电商平台", "可创造、组合、交易的 Skill 经营生态", "AI 支付授权、预算审批与自动对账", "3D 办公场景、桌宠与空间化人机交互"],
+        state: "STANDARDIZE · 平台标准期",
+        phase: "COMMERCE AGENT PLATFORM · SELLERBENCH",
+        title: "让能力跨平台复用，并建立行业标准",
+        copy: "把 Amazon 验证过的能力抽象为统一电商对象模型和 Seller Harness V2，让 Skill、数据与专业 Agent 跨平台复用；同时用 SellerBench 衡量真实经营能力、可靠性、安全性和任务成本。",
+        items: ["AI 店长从 Amazon 走向多电商平台", "SellerBench：卖家 Agent 经营基准与 L1—L5 认证", "可创造、组合和交易的 Skill 经营生态", "AI 支付授权、预算审批与自动对账", "3D 办公空间与新一代人机协作入口"],
         autonomy: "L3 → L4",
         autonomyCopy: "经营闭环 → 多 Agent 组织",
-        outcome: "AI 店长能够跨平台运行经营闭环，并组织多个专业 Agent 协同工作",
+        outcome: "同一经营意图可以跨平台、跨服务商运行，并由 SellerBench 持续验证真实能力",
       },
       {
         year: "2028+",
         state: "GLOBAL · 全球网络期",
         phase: "WEB 4.0 · GLOBAL AGENT NETWORK",
-        title: "AI 店长出海，成为 Web 4.0 商业主体",
-        copy: "面向全球市场推出海外 AI 店长，连接全球电商平台与服务生态。在可验证身份、预算和授权边界内，让 AI 店长逐步具备独立协作、价值交换与持续学习能力。",
-        items: ["海外 AI 店长与全球电商平台网络", "Web 4.0 AI 店长身份、授权与交易体系", "项目代币、社区贡献与 Skill 生态激励", "跨境电商行业模型与全球开发者生态"],
+        title: "连接全球交易网络，完成销售闭环",
+        copy: "海外 AI 店长以卖家授权的商业主体连接全球平台和服务网络。从商品洞察、供应匹配、上架增长、交易支付到履约复盘，AI 统一选择并调度最合适的能力节点。",
+        items: ["海外 AI 店长与全球电商平台网络", "Web 4.0 身份、授权、预算与交易体系", "平台、供应链、物流、支付与服务商 Agent 网络", "项目代币、社区贡献与 Skill 生态激励", "跨境电商行业模型与全球开发者生态"],
         autonomy: "L5",
         autonomyCopy: "受控自治的商业 Agent 主体",
-        outcome: "一个能够在全球商业网络中协作、交易、学习并持续进化的 AI 店长主体",
+        outcome: "一个商品意图可由全球 Agent 网络协作完成，最终转化为可验证的交易、履约与复购",
       },
     ],
     closingEyebrow: "THE OPERATING SYSTEM FOR SELLERS",
@@ -356,14 +366,24 @@ const content = {
       ["MCP", "Give AI controlled access to open tools"],
       ["Harness", "Govern permission, approval and verification"],
     ],
-    roadmapEyebrow: "PRODUCT EVOLUTION · 2026—2028+",
-    roadmapTitle: "From an AI COO that gets work done to a global commerce agent network",
+    roadmapEyebrow: "PRODUCT EVOLUTION · INTENT TO REVENUE · 2026—2028+",
+    roadmapTitle: "From product intent to a global sales loop",
     roadmapCopy:
-      "Hugo AI follows one deliberate evolution: become the cross-border commerce IDE for Amazon sellers, expand into a multi-commerce agent platform, then emerge as a global commercial agent that can collaborate, transact and continuously evolve.",
+      "Hugo AI does not add another tool. It compiles product and operating intent into market validation, supply coordination, launch, growth, transactions, fulfillment and learning—turning platforms and service providers from fragmented intermediaries into callable, comparable and verifiable capabilities.",
+    roadmapLoopEyebrow: "COMMERCE ORCHESTRATOR · ONE CONTINUOUS LOOP",
+    roadmapLoopTitle: "One intent across the entire sales journey",
+    roadmapLoopCopy: "The AI COO understands the goal, assigns work, selects services, controls budget and verifies outcomes. Every result returns to the knowledge base and improves the next operating cycle.",
+    roadmapLoop: [
+      ["01", "Product / operating intent", "What to sell · who to serve · target outcome"],
+      ["02", "Market and product validation", "Demand · competition · margin · compliance · supply"],
+      ["03", "Launch and growth", "Listing · pricing · ads · content · conversion"],
+      ["04", "Transaction and fulfillment", "Orders · payments · inventory · logistics · service"],
+      ["05", "Review and relearn", "Verify · retain knowledge · continuously improve"],
+    ],
     roadmapOutcome: "Stage outcome",
     roadmapAutonomyEyebrow: "AGENT AUTONOMY · L1—L5",
-    roadmapAutonomyTitle: "The AI COO gains autonomy one controlled level at a time",
-    roadmapAutonomyCopy: "Every new level is built on explicit permissions, human control and verified outcomes. Autonomy expands gradually—from decision support to bounded commercial agency.",
+    roadmapAutonomyTitle: "Autonomy rises one level at a time as AI takes on more of the sales loop",
+    roadmapAutonomyCopy: "L1–L5 does not unlock every permission at once. Identity, budget, approval and outcome verification let the AI COO grow from decision support into bounded commercial agency.",
     autonomyLevels: [
       ["L1", "Operating assistant", "Understand · Recommend"],
       ["L2", "Execution copilot", "Plan · Execute after approval"],
@@ -375,35 +395,35 @@ const content = {
       {
         year: "2026",
         state: "CURRENT · CORE PRODUCT",
-        phase: "AI COO · CODEX FOR SELLERS",
-        title: "Become the cross-border commerce IDE for Amazon sellers",
-        copy: "Use the AI COO as one operating entrance for Amazon storefront, Seller Central, ads, ERP, logistics and team tasks. Multiple systems collaborate around a business goal as operations become increasingly automated.",
-        items: ["AI COO and Codex-for-sellers workspace", "Cross-border IDE for chat, browser, knowledge and tasks", "Amazon storefront, backend, ads, ERP and logistics collaboration", "Operations automation and the first Seller Harness V1"],
+        phase: "AI COO · CODEX FOR SELLERS · SELLER IDE",
+        title: "Compile operating intent into executable work",
+        copy: "Use Amazon as the first production environment and bring storefront, Seller Central, ads, ERP, logistics, knowledge and team work into one Seller Codex. Sellers state the goal; AI builds the path and executes within approval boundaries.",
+        items: ["AI COO and Codex-for-sellers workspace", "Cross-border IDE for chat, browser, knowledge, Skills and tasks", "Amazon storefront, backend, ads, ERP and logistics collaboration", "Daily operating loops generated from a business goal", "Seller Harness V1 for permission, approval, execution and verification"],
         autonomy: "L1 → L2",
         autonomyCopy: "Operating assistant → approved execution",
-        outcome: "Sellers set a goal; AI understands context, builds the plan and executes within approval boundaries",
+        outcome: "One operating goal becomes an approvable, executable and verifiable Amazon operating loop",
       },
       {
         year: "2027",
-        state: "SCALE · ECOSYSTEM",
-        phase: "MULTI-COMMERCE AGENT PLATFORM",
-        title: "Scale from Amazon into multiple commerce platforms",
-        copy: "Abstract the proven single-platform AI COO into one operating system where Skills, data and agent teams can be reused across marketplaces—then add payment authorization and spatial collaboration.",
-        items: ["AI COO expands from one to many commerce platforms", "A composable and tradable Skill operating ecosystem", "Agent payments with budget approval and reconciliation", "3D office, companion and spatial human–AI interaction"],
+        state: "STANDARDIZE · PLATFORM",
+        phase: "COMMERCE AGENT PLATFORM · SELLERBENCH",
+        title: "Reuse capability across platforms and establish the standard",
+        copy: "Abstract proven Amazon capabilities into a unified commerce object model and Seller Harness V2 so Skills, data and specialist agents can move across marketplaces. SellerBench measures real operating ability, reliability, safety and cost.",
+        items: ["AI COO expands from Amazon to multiple commerce platforms", "SellerBench for seller-agent evaluation and L1–L5 certification", "A composable and tradable Skill operating ecosystem", "Agent payments with budget approval and reconciliation", "3D workspace and a new human–AI collaboration interface"],
         autonomy: "L3 → L4",
         autonomyCopy: "Operating loops → multi-agent organization",
-        outcome: "The AI COO runs cross-platform loops and coordinates teams of specialist agents",
+        outcome: "One operating intent runs across platforms and providers, continuously verified by SellerBench",
       },
       {
         year: "2028+",
         state: "GLOBAL · NETWORK",
         phase: "WEB 4.0 · GLOBAL AGENT NETWORK",
-        title: "Take the AI COO global as a Web 4.0 commercial entity",
-        copy: "Launch the international AI COO and connect the world's commerce and service ecosystems. Within verifiable identity, budget and authorization boundaries, the AI COO gains the ability to collaborate, exchange value and continuously learn.",
-        items: ["International AI COO and a global commerce platform network", "Web 4.0 identity, authorization and transaction infrastructure", "Project token, community contribution and Skill incentives", "Cross-border commerce industry models and global developers"],
+        title: "Connect the global transaction network and close the sales loop",
+        copy: "The international AI COO acts under seller authorization across global platforms and services. From product discovery and supply matching to launch, payment, fulfillment and review, AI selects and orchestrates the best capability for every step.",
+        items: ["International AI COO and a global commerce platform network", "Web 4.0 identity, authorization, budget and transaction infrastructure", "A network of platform, supply, logistics, payment and provider agents", "Project token, community contribution and Skill incentives", "Cross-border commerce industry models and global developers"],
         autonomy: "L5",
         autonomyCopy: "A bounded autonomous commercial agent",
-        outcome: "An AI COO that can collaborate, transact, learn and continuously evolve across global commerce",
+        outcome: "One product intent is fulfilled by a global agent network and becomes verified transactions, fulfillment and repeat growth",
       },
     ],
     closingEyebrow: "THE OPERATING SYSTEM FOR SELLERS",
@@ -778,6 +798,26 @@ export function LandingPage({ locale }: { locale: Locale }) {
             <h2>{t.roadmapTitle}</h2>
             <p>{t.roadmapCopy}</p>
           </div>
+          <div className="roadmap-loop">
+            <div className="roadmap-loop-heading">
+              <div><p className="eyebrow">{t.roadmapLoopEyebrow}</p><h3>{t.roadmapLoopTitle}</h3></div>
+              <p>{t.roadmapLoopCopy}</p>
+            </div>
+            <div className="roadmap-loop-track">
+              {t.roadmapLoop.map(([index, title, copy], itemIndex) => (
+                <article key={title} className={`roadmap-loop-step loop-step-${itemIndex + 1}`}>
+                  <header><span>{index}</span><i>{itemIndex < t.roadmapLoop.length - 1 ? "→" : "↻"}</i></header>
+                  <strong>{title}</strong>
+                  <small>{copy}</small>
+                </article>
+              ))}
+            </div>
+            <div className="roadmap-orchestrator">
+              <span className="brand-symbol"><i /><b>H</b></span>
+              <p><strong>HUGO AI · COMMERCE ORCHESTRATOR</strong><small>{isZh ? "统一调度：电商平台 · ERP · 广告 · 供应链 · 物流 · 支付 · 服务商" : "Orchestrating platforms · ERP · ads · supply · logistics · payments · providers"}</small></p>
+              <b>INTENT → REVENUE → LEARNING</b>
+            </div>
+          </div>
           <div className="roadmap-axis" aria-hidden="true">
             {t.roadmapStages.map((stage, index) => (
               <span key={stage.year} className={index === 0 ? "is-current" : ""}>
@@ -797,7 +837,7 @@ export function LandingPage({ locale }: { locale: Locale }) {
                 <h3>{stage.title}</h3>
                 <p className="roadmap-stage-copy">{stage.copy}</p>
                 <ol>
-                  {stage.items.map((item, itemIndex) => <li key={item}><span>0{itemIndex + 1}</span>{item}</li>)}
+                  {stage.items.map((item, itemIndex) => <li key={item} className={item.includes("SellerBench") ? "is-benchmark" : ""}><span>0{itemIndex + 1}</span>{item}</li>)}
                 </ol>
                 <footer>
                   <span>{t.roadmapOutcome}</span>
