@@ -11,6 +11,7 @@ const content = {
       ["能力", "#capabilities"],
       ["生态", "#ecosystem"],
       ["架构", "#harness"],
+      ["路线图", "#roadmap"],
     ],
     lang: "EN",
     langHref: "/en",
@@ -147,6 +148,40 @@ const content = {
       ["MCP", "让开放工具成为 AI 的受控能力"],
       ["Harness", "守住审批、权限、执行与验证边界"],
     ],
+    roadmapEyebrow: "PRODUCT EVOLUTION · 2026—2028+",
+    roadmapTitle: "从能干活的 AI 店长，到全球商业 Agent 网络",
+    roadmapCopy:
+      "这不是一张功能清单，而是一条清晰的能力曲线：先完成亚马逊经营闭环，再把 Seller Harness 复制到多平台，最终形成能够安全交易、持续学习与全球协作的商业 Agent 基础设施。",
+    roadmapOutcome: "阶段成果",
+    roadmapStages: [
+      {
+        year: "2026",
+        state: "CURRENT · 正在构建",
+        phase: "SELLER AGENT OS",
+        title: "让 AI 从“会回答”，走向“能完成经营结果”",
+        copy: "聚焦 Amazon 卖家真实生产环境，打通从经营目标、任务规划、人工审批，到工具执行、结果验证与知识沉淀的每日闭环。",
+        items: ["卖家版 IDE 与 AI 店长 IP", "Seller Graph 与卖家知识库", "可复用 Skill 与人机任务面板", "Seller Harness V1：权限、审批、执行、回读与审计"],
+        outcome: "一个可规划、可审批、可执行、可验证的生产级 AI 店长",
+      },
+      {
+        year: "2027",
+        state: "SCALE · 平台化复制",
+        phase: "COMMERCE AGENT PLATFORM",
+        title: "从单平台经营，走向多 Agent、多平台协同",
+        copy: "建立统一电商对象模型和 Seller Harness V2，把 Amazon 已验证的经营能力复制到更多电商平台，并形成新的空间化协作与资金授权入口。",
+        items: ["统一商品、订单、库存、广告与结算模型", "多 Agent 团队与跨平台 Skill 编排", "3D 办公空间、桌宠与任务状态可视化", "国内 AI 支付授权、插件市场与 MCP 生态"],
+        outcome: "一套可以跨店铺、跨角色、跨平台复用的电商 Agent 平台",
+      },
+      {
+        year: "2028+",
+        state: "GLOBAL · 全球网络",
+        phase: "GLOBAL AGENT NETWORK",
+        title: "从经营系统，走向全球商业 Agent 网络",
+        copy: "推出海外版 AI 店长，连接全球电商、支付与开发者生态，让 Agent 在清晰的身份、预算和授权边界内协作、交易、学习并持续进化。",
+        items: ["海外 AI 店长与多语言、本地化体系", "全球电商平台与跨市场 Commerce Graph", "授权型 Agent 支付、贡献积分与社区生态", "AI 店长领域模型与全球开发者网络"],
+        outcome: "具备身份、授权、交易、学习与持续进化能力的全球商业 Agent 网络",
+      },
+    ],
     closingEyebrow: "THE OPERATING SYSTEM FOR SELLERS",
     closingTitle: "从今天起，不再经营一堆工具。经营你的目标。",
     closingCopy: "雨果AI 店长正在面向 Amazon 美国站卖家开放首批内测名额。",
@@ -160,6 +195,7 @@ const content = {
       ["Capabilities", "#capabilities"],
       ["Ecosystem", "#ecosystem"],
       ["Architecture", "#harness"],
+      ["Roadmap", "#roadmap"],
     ],
     lang: "中文",
     langHref: "/",
@@ -295,6 +331,40 @@ const content = {
       ["Skills", "Encode reusable, auditable playbooks"],
       ["MCP", "Give AI controlled access to open tools"],
       ["Harness", "Govern permission, approval and verification"],
+    ],
+    roadmapEyebrow: "PRODUCT EVOLUTION · 2026—2028+",
+    roadmapTitle: "From an AI COO that gets work done to a global commerce agent network",
+    roadmapCopy:
+      "This is not a feature checklist. It is one capability curve: close the Amazon operating loop, scale Seller Harness across commerce platforms, then build infrastructure for agents to transact, learn and collaborate globally within clear boundaries.",
+    roadmapOutcome: "Stage outcome",
+    roadmapStages: [
+      {
+        year: "2026",
+        state: "CURRENT · IN BUILD",
+        phase: "SELLER AGENT OS",
+        title: "Move AI from answering questions to delivering operating outcomes",
+        copy: "Focus on real Amazon production workflows, connecting goals, planning and human approval with tool execution, read-back verification and daily knowledge compounding.",
+        items: ["Seller IDE and a trusted AI COO identity", "Seller Graph and operating knowledge base", "Reusable Skills and a human × agent task board", "Seller Harness V1: permission, approval, execution, verification and audit"],
+        outcome: "A production AI COO that can plan, request approval, execute and prove the result",
+      },
+      {
+        year: "2027",
+        state: "SCALE · PLATFORM",
+        phase: "COMMERCE AGENT PLATFORM",
+        title: "Expand from one marketplace to multi-agent, multi-platform operations",
+        copy: "Create a canonical commerce model and Seller Harness V2, then carry proven Amazon workflows into more platforms with spatial collaboration and bounded payment authorization.",
+        items: ["Canonical product, order, inventory, ads and settlement models", "Multi-agent teams and cross-platform Skill orchestration", "3D office, companion and spatial task visibility", "Domestic agent payments, plugin marketplace and MCP ecosystem"],
+        outcome: "One commerce agent platform reusable across stores, roles and marketplaces",
+      },
+      {
+        year: "2028+",
+        state: "GLOBAL · NETWORK",
+        phase: "GLOBAL AGENT NETWORK",
+        title: "Evolve from an operating system into a global commerce agent network",
+        copy: "Launch the international AI COO and connect global commerce, payments and developers so agents can collaborate, transact, learn and improve within explicit identity, budget and authorization boundaries.",
+        items: ["International AI COO with multilingual localization", "Global marketplaces and a cross-market Commerce Graph", "Authorized agent payments, contribution credits and community ecosystem", "Domain AI COO models and a global developer network"],
+        outcome: "A global commerce agent network with identity, authorization, transactions, learning and continuous evolution",
+      },
     ],
     closingEyebrow: "THE OPERATING SYSTEM FOR SELLERS",
     closingTitle: "Stop operating a pile of tools. Start operating toward a goal.",
@@ -599,6 +669,52 @@ export function LandingPage({ locale }: { locale: Locale }) {
         </div>
       </section>
 
+      <section className="roadmap" id="roadmap">
+        <div className="roadmap-grid" aria-hidden="true" />
+        <div className="roadmap-glow" aria-hidden="true"><i /><i /><i /></div>
+        <div className="section-shell roadmap-inner">
+          <div className="roadmap-intro">
+            <p className="eyebrow">{t.roadmapEyebrow}</p>
+            <h2>{t.roadmapTitle}</h2>
+            <p>{t.roadmapCopy}</p>
+          </div>
+          <div className="roadmap-axis" aria-hidden="true">
+            {t.roadmapStages.map((stage, index) => (
+              <span key={stage.year} className={index === 0 ? "is-current" : ""}>
+                <i>{index === 0 ? "●" : "○"}</i><b>{stage.year}</b>
+              </span>
+            ))}
+          </div>
+          <div className="roadmap-stages">
+            {t.roadmapStages.map((stage, index) => (
+              <article key={stage.year} className={`roadmap-stage stage-${index + 1}${index === 0 ? " is-current" : ""}`}>
+                <header>
+                  <strong>{stage.year}</strong>
+                  <span><i />{stage.state}</span>
+                </header>
+                <p className="roadmap-phase">{stage.phase}</p>
+                <h3>{stage.title}</h3>
+                <p className="roadmap-stage-copy">{stage.copy}</p>
+                <ol>
+                  {stage.items.map((item, itemIndex) => <li key={item}><span>0{itemIndex + 1}</span>{item}</li>)}
+                </ol>
+                <footer>
+                  <span>{t.roadmapOutcome}</span>
+                  <strong>{stage.outcome}</strong>
+                </footer>
+              </article>
+            ))}
+          </div>
+          <div className="roadmap-evolution">
+            <span><i>01</i>{isZh ? "可靠执行" : "Reliable execution"}</span>
+            <b>→</b>
+            <span><i>02</i>{isZh ? "平台化协同" : "Platform coordination"}</span>
+            <b>→</b>
+            <span><i>03</i>{isZh ? "全球交易与进化" : "Global transactions + evolution"}</span>
+          </div>
+        </div>
+      </section>
+
       <section className="closing" id="access">
         <div className="closing-glow" aria-hidden="true" />
         <div className="section-shell closing-inner">
@@ -614,7 +730,7 @@ export function LandingPage({ locale }: { locale: Locale }) {
 
       <footer className="site-footer">
         <div><Brand /><p>{t.footerLine}</p></div>
-        <div className="footer-links"><a href="#platform">{t.nav[0][0]}</a><a href="#capabilities">{t.nav[1][0]}</a><a href="#harness">{t.nav[3][0]}</a><a href={t.langHref}>{t.lang}</a></div>
+        <div className="footer-links"><a href="#platform">{t.nav[0][0]}</a><a href="#capabilities">{t.nav[1][0]}</a><a href="#harness">{t.nav[3][0]}</a><a href="#roadmap">{t.nav[4][0]}</a><a href={t.langHref}>{t.lang}</a></div>
         <span>© 2026 HUGO AI</span>
       </footer>
     </main>
